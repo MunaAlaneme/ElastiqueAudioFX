@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/mac/Downloads/elastique_reconstruction/build/cmake_install.cmake",
+		"/Users/mac/Downloads/elastique_reconstruction/build/_deps/juce-build/cmake_install.cmake",
+		"/Users/mac/Downloads/elastique_reconstruction/build/_deps/juce-build/modules/cmake_install.cmake",
+		"/Users/mac/Downloads/elastique_reconstruction/build/_deps/juce-build/extras/Build/cmake_install.cmake",
+		"/Users/mac/Downloads/elastique_reconstruction/build/_deps/juce-build/extras/Build/juceaide/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
