@@ -1,5 +1,10 @@
-cmake --build . --config Release
+Decompiled from NotSoBot
 
+
+Build:
+```
+cmake --build . --config Release
+```
 Or
 
 ```
