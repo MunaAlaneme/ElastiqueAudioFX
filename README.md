@@ -16,3 +16,9 @@ mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
 cmake --build . --config Release
 ```
+
+Once finished, you will find your compiled plugins in:
+
+VST3: build/ElastiquePlugin_artefacts/Release/VST3/Elastique Skeleton.vst3
+
+AU: build/ElastiquePlugin_artefacts/Release/AU/Elastique Skeleton.component
