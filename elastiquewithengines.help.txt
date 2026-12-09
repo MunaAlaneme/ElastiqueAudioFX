@@ -1,0 +1,25 @@
+Usage: elastique SHIFT [SHIFT ...] INPUT [-o OUTPUT.wav|OUTPUT.mkv]
+       elastique --a17 -6 8 input.mp4
+       elastique --engine soloist 3 voice.wav
+
+Shifts are semitones, including decimals, from -36 to +36.
+If INPUT is omitted, its path is requested interactively.
+
+  --engine NAME          Engine (default: original Elastique Pro)
+                           elastique|pro    Elastique Pro
+                           efficient|eff    Elastique Efficient (low CPU)
+                           soloist          Elastique Soloist, monophonic
+                           speech           Elastique Soloist, speech
+                           mode0..mode5     raw Elastique engine modes
+                           a17              Sony A17 Drums
+  --a17                  Sony A17 Drums (minimum echo) preset
+  --formants             Preserve formants (Elastique only)
+  --audio-only           Extract audio from video, output WAV
+  -i, --input FILE       Explicit input path
+  -o, --output FILE      Output; default: INPUT.pitched.wav/.mkv
+  --force                Replace an existing output
+  -h, --help             Show this help
+
+Voices are summed at full gain; no averaging, normalization or limiter.
+Output is float32 PCM. Video is copied into MKV without re-encoding.
+Native x86-64 Linux binary port; original DSP instructions are embedded.

@@ -1,0 +1,6043 @@
+[
+  {
+    "index": 0,
+    "record_offset": 0,
+    "patch_offset": 6588760,
+    "name": "?tellg@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA?AV?$fpos@H@2@XZ",
+    "extra": 4875426
+  },
+  {
+    "index": 1,
+    "record_offset": 24,
+    "patch_offset": 6588768,
+    "name": "??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@H@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 2,
+    "record_offset": 48,
+    "patch_offset": 6588776,
+    "name": "?write@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@PEBD_J@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 3,
+    "record_offset": 72,
+    "patch_offset": 6588784,
+    "name": "??_D?$basic_ofstream@DU?$char_traits@D@std@@@std@@QEAAXXZ",
+    "extra": 4875426
+  },
+  {
+    "index": 4,
+    "record_offset": 96,
+    "patch_offset": 6588792,
+    "name": "??0?$basic_ofstream@DU?$char_traits@D@std@@@std@@QEAA@PEBDHH@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 5,
+    "record_offset": 120,
+    "patch_offset": 6588800,
+    "name": "?clear@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 6,
+    "record_offset": 144,
+    "patch_offset": 6588808,
+    "name": "?read@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@PEAD_J@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 7,
+    "record_offset": 168,
+    "patch_offset": 6588816,
+    "name": "??_D?$basic_ifstream@DU?$char_traits@D@std@@@std@@QEAAXXZ",
+    "extra": 4875426
+  },
+  {
+    "index": 8,
+    "record_offset": 192,
+    "patch_offset": 6588824,
+    "name": "??0?$basic_ifstream@DU?$char_traits@D@std@@@std@@QEAA@PEBDHH@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 9,
+    "record_offset": 216,
+    "patch_offset": 6588832,
+    "name": "?resize@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_K@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 10,
+    "record_offset": 240,
+    "patch_offset": 6588840,
+    "name": "?npos@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@2_KB",
+    "extra": 4875426
+  },
+  {
+    "index": 11,
+    "record_offset": 264,
+    "patch_offset": 6588848,
+    "name": "?rfind@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 12,
+    "record_offset": 288,
+    "patch_offset": 6588856,
+    "name": "?erase@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_K0@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 13,
+    "record_offset": 312,
+    "patch_offset": 6588864,
+    "name": "??$?HDU?$char_traits@D@std@@V?$allocator@D@1@@std@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@AEBV10@D@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 14,
+    "record_offset": 336,
+    "patch_offset": 6588872,
+    "name": "?seekg@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@V?$fpos@H@2@@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 15,
+    "record_offset": 360,
+    "patch_offset": 6588880,
+    "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@H@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 16,
+    "record_offset": 384,
+    "patch_offset": 6588888,
+    "name": "??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV01@AEBV01@@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 17,
+    "record_offset": 408,
+    "patch_offset": 6588896,
+    "name": "??_D?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAXXZ",
+    "extra": 4875426
+  },
+  {
+    "index": 18,
+    "record_offset": 432,
+    "patch_offset": 6588904,
+    "name": "?str@?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@XZ",
+    "extra": 4875426
+  },
+  {
+    "index": 19,
+    "record_offset": 456,
+    "patch_offset": 6588912,
+    "name": "??5?$basic_istream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@AEAM@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 20,
+    "record_offset": 480,
+    "patch_offset": 6588920,
+    "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@M@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 21,
+    "record_offset": 504,
+    "patch_offset": 6588928,
+    "name": "??0?$allocator@D@std@@QEAA@XZ",
+    "extra": 4875426
+  },
+  {
+    "index": 22,
+    "record_offset": 528,
+    "patch_offset": 6588936,
+    "name": "??0?$allocator@D@std@@QEAA@AEBV01@@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 23,
+    "record_offset": 552,
+    "patch_offset": 6588944,
+    "name": "?deallocate@?$allocator@D@std@@QEAAXPEAD_K@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 24,
+    "record_offset": 576,
+    "patch_offset": 6588952,
+    "name": "?allocate@?$allocator@D@std@@QEAAPEAD_K@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 25,
+    "record_offset": 600,
+    "patch_offset": 6588960,
+    "name": "?max_size@?$allocator@D@std@@QEBA_KXZ",
+    "extra": 4875426
+  },
+  {
+    "index": 26,
+    "record_offset": 624,
+    "patch_offset": 6588968,
+    "name": "??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@AEBV01@@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 27,
+    "record_offset": 648,
+    "patch_offset": 6588976,
+    "name": "?compare@?$char_traits@_W@std@@SAHPEB_W0_K@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 28,
+    "record_offset": 672,
+    "patch_offset": 6588984,
+    "name": "?assign@?$char_traits@_W@std@@SAPEA_WPEA_W_K_W@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 29,
+    "record_offset": 696,
+    "patch_offset": 6588992,
+    "name": "?tellp@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAA?AV?$fpos@H@2@XZ",
+    "extra": 4875426
+  },
+  {
+    "index": 30,
+    "record_offset": 720,
+    "patch_offset": 6589000,
+    "name": "??$?MDU?$char_traits@D@std@@V?$allocator@D@1@@std@@YA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@0@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 31,
+    "record_offset": 744,
+    "patch_offset": 6589008,
+    "name": "?seekp@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@V?$fpos@H@2@@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 32,
+    "record_offset": 768,
+    "patch_offset": 6589016,
+    "name": "?find@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA_KPEBD_K1@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 33,
+    "record_offset": 792,
+    "patch_offset": 6589024,
+    "name": "?replace@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_K0PEBD0@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 34,
+    "record_offset": 816,
+    "patch_offset": 6589032,
+    "name": "??$?6DU?$char_traits@D@std@@V?$allocator@D@1@@std@@YAAEAV?$basic_ostream@DU?$char_traits@D@std@@@0@AEAV10@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 35,
+    "record_offset": 840,
+    "patch_offset": 6589040,
+    "name": "??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ",
+    "extra": 4875426
+  },
+  {
+    "index": 36,
+    "record_offset": 864,
+    "patch_offset": 6589048,
+    "name": "??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV01@PEBD@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 37,
+    "record_offset": 888,
+    "patch_offset": 6589056,
+    "name": "?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 38,
+    "record_offset": 912,
+    "patch_offset": 6589064,
+    "name": "?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 39,
+    "record_offset": 936,
+    "patch_offset": 6589072,
+    "name": "?str@?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@XZ",
+    "extra": 4875426
+  },
+  {
+    "index": 40,
+    "record_offset": 960,
+    "patch_offset": 6589080,
+    "name": "??0?$_String_val@DV?$allocator@D@std@@@std@@QEAA@AEBV01@@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 41,
+    "record_offset": 984,
+    "patch_offset": 6589088,
+    "name": "??0?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@H@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 42,
+    "record_offset": 1008,
+    "patch_offset": 6589096,
+    "name": "??_D?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAXXZ",
+    "extra": 4875426
+  },
+  {
+    "index": 43,
+    "record_offset": 1032,
+    "patch_offset": 6589104,
+    "name": "??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@PEBD@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 44,
+    "record_offset": 1056,
+    "patch_offset": 6589112,
+    "name": "?sputc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHD@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 45,
+    "record_offset": 1080,
+    "patch_offset": 6589120,
+    "name": "?sputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAA_JPEBD_J@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 46,
+    "record_offset": 1104,
+    "patch_offset": 6589128,
+    "name": "?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z",
+    "extra": 4875426
+  },
+  {
+    "index": 47,
+    "record_offset": 1128,
+    "patch_offset": 6589136,
+    "name": "?uncaught_exception@std@@YA_NXZ",
+    "extra": 4875426
+  },
+  {
+    "index": 48,
+    "record_offset": 1152,
+    "patch_offset": 6589144,
+    "name": "?_Osfx@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAXXZ",
+    "extra": 4875426
+  },
+  {
+    "index": 49,
+    "record_offset": 1176,
+    "patch_offset": 6589152,
+    "name": "?flush@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@XZ",
+    "extra": 4875426
+  },
+  {
+    "index": 50,
+    "record_offset": 1200,
+    "patch_offset": 6589160,
+    "name": "?_Unlock@_Mutex@std@@QEAAXXZ",
+    "extra": 4875426
+  },
+  {
+    "index": 51,
+    "record_offset": 1224,
+    "patch_offset": 6589168,
+    "name": "?_Lock@_Mutex@std@@QEAAXXZ",
+    "extra": 4875426
+  },
+  {
+    "index": 52,
+    "record_offset": 1248,
+    "patch_offset": 6589176,
+    "name": "??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ",
+    "extra": 4875426
+  },
+  {
+    "index": 53,
+    "record_offset": 1272,
+    "patch_offset": 6589184,
+    "name": "?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBAPEBDXZ",
+    "extra": 4875426
+  },
+  {
+    "index": 54,
+    "record_offset": 1296,
+    "patch_offset": 6587328,
+    "name": "FindFirstFileExW",
+    "extra": 4875541
+  },
+  {
+    "index": 55,
+    "record_offset": 1320,
+    "patch_offset": 6587336,
+    "name": "GetExitCodeProcess",
+    "extra": 4875541
+  },
+  {
+    "index": 56,
+    "record_offset": 1344,
+    "patch_offset": 6587344,
+    "name": "ReleaseSemaphore",
+    "extra": 4875541
+  },
+  {
+    "index": 57,
+    "record_offset": 1368,
+    "patch_offset": 6587352,
+    "name": "CreateSemaphoreW",
+    "extra": 4875541
+  },
+  {
+    "index": 58,
+    "record_offset": 1392,
+    "patch_offset": 6587360,
+    "name": "GetLastError",
+    "extra": 4875541
+  },
+  {
+    "index": 59,
+    "record_offset": 1416,
+    "patch_offset": 6587368,
+    "name": "FormatMessageA",
+    "extra": 4875541
+  },
+  {
+    "index": 60,
+    "record_offset": 1440,
+    "patch_offset": 6587376,
+    "name": "LocalFree",
+    "extra": 4875541
+  },
+  {
+    "index": 61,
+    "record_offset": 1464,
+    "patch_offset": 6587384,
+    "name": "WaitForSingleObject",
+    "extra": 4875541
+  },
+  {
+    "index": 62,
+    "record_offset": 1488,
+    "patch_offset": 6587392,
+    "name": "GetVolumeInformationW",
+    "extra": 4875541
+  },
+  {
+    "index": 63,
+    "record_offset": 1512,
+    "patch_offset": 6587400,
+    "name": "LeaveCriticalSection",
+    "extra": 4875541
+  },
+  {
+    "index": 64,
+    "record_offset": 1536,
+    "patch_offset": 6587408,
+    "name": "EnterCriticalSection",
+    "extra": 4875541
+  },
+  {
+    "index": 65,
+    "record_offset": 1560,
+    "patch_offset": 6587416,
+    "name": "DeleteCriticalSection",
+    "extra": 4875541
+  },
+  {
+    "index": 66,
+    "record_offset": 1584,
+    "patch_offset": 6587424,
+    "name": "InitializeCriticalSection",
+    "extra": 4875541
+  },
+  {
+    "index": 67,
+    "record_offset": 1608,
+    "patch_offset": 6587432,
+    "name": "WriteProcessMemory",
+    "extra": 4875541
+  },
+  {
+    "index": 68,
+    "record_offset": 1632,
+    "patch_offset": 6587440,
+    "name": "OpenProcess",
+    "extra": 4875541
+  },
+  {
+    "index": 69,
+    "record_offset": 1656,
+    "patch_offset": 6587448,
+    "name": "ReadProcessMemory",
+    "extra": 4875541
+  },
+  {
+    "index": 70,
+    "record_offset": 1680,
+    "patch_offset": 6587456,
+    "name": "GetCurrentProcess",
+    "extra": 4875541
+  },
+  {
+    "index": 71,
+    "record_offset": 1704,
+    "patch_offset": 6587464,
+    "name": "DuplicateHandle",
+    "extra": 4875541
+  },
+  {
+    "index": 72,
+    "record_offset": 1728,
+    "patch_offset": 6587472,
+    "name": "UnmapViewOfFile",
+    "extra": 4875541
+  },
+  {
+    "index": 73,
+    "record_offset": 1752,
+    "patch_offset": 6587480,
+    "name": "CreateFileMappingW",
+    "extra": 4875541
+  },
+  {
+    "index": 74,
+    "record_offset": 1776,
+    "patch_offset": 6587488,
+    "name": "GetCurrentProcessId",
+    "extra": 4875541
+  },
+  {
+    "index": 75,
+    "record_offset": 1800,
+    "patch_offset": 6587496,
+    "name": "MapViewOfFile",
+    "extra": 4875541
+  },
+  {
+    "index": 76,
+    "record_offset": 1824,
+    "patch_offset": 6587504,
+    "name": "CloseHandle",
+    "extra": 4875541
+  },
+  {
+    "index": 77,
+    "record_offset": 1848,
+    "patch_offset": 6587512,
+    "name": "WideCharToMultiByte",
+    "extra": 4875541
+  },
+  {
+    "index": 78,
+    "record_offset": 1872,
+    "patch_offset": 6587520,
+    "name": "GetProfileStringW",
+    "extra": 4875541
+  },
+  {
+    "index": 79,
+    "record_offset": 1896,
+    "patch_offset": 6587528,
+    "name": "CreateFileW",
+    "extra": 4875541
+  },
+  {
+    "index": 80,
+    "record_offset": 1920,
+    "patch_offset": 6587536,
+    "name": "GetCommState",
+    "extra": 4875541
+  },
+  {
+    "index": 81,
+    "record_offset": 1944,
+    "patch_offset": 6587544,
+    "name": "SetCommState",
+    "extra": 4875541
+  },
+  {
+    "index": 82,
+    "record_offset": 1968,
+    "patch_offset": 6587552,
+    "name": "WriteFile",
+    "extra": 4875541
+  },
+  {
+    "index": 83,
+    "record_offset": 1992,
+    "patch_offset": 6587560,
+    "name": "lstrcmpW",
+    "extra": 4875541
+  },
+  {
+    "index": 84,
+    "record_offset": 2016,
+    "patch_offset": 6587568,
+    "name": "SetFilePointerEx",
+    "extra": 4875541
+  },
+  {
+    "index": 85,
+    "record_offset": 2040,
+    "patch_offset": 6587576,
+    "name": "lstrcmpA",
+    "extra": 4875541
+  },
+  {
+    "index": 86,
+    "record_offset": 2064,
+    "patch_offset": 6587584,
+    "name": "DosDateTimeToFileTime",
+    "extra": 4875541
+  },
+  {
+    "index": 87,
+    "record_offset": 2088,
+    "patch_offset": 6587592,
+    "name": "lstrlenA",
+    "extra": 4875541
+  },
+  {
+    "index": 88,
+    "record_offset": 2112,
+    "patch_offset": 6587600,
+    "name": "GetVersionExW",
+    "extra": 4875541
+  },
+  {
+    "index": 89,
+    "record_offset": 2136,
+    "patch_offset": 6587608,
+    "name": "GetProfileIntW",
+    "extra": 4875541
+  },
+  {
+    "index": 90,
+    "record_offset": 2160,
+    "patch_offset": 6587616,
+    "name": "SetErrorMode",
+    "extra": 4875541
+  },
+  {
+    "index": 91,
+    "record_offset": 2184,
+    "patch_offset": 6587624,
+    "name": "GlobalAlloc",
+    "extra": 4875541
+  },
+  {
+    "index": 92,
+    "record_offset": 2208,
+    "patch_offset": 6587632,
+    "name": "GlobalLock",
+    "extra": 4875541
+  },
+  {
+    "index": 93,
+    "record_offset": 2232,
+    "patch_offset": 6587640,
+    "name": "GlobalHandle",
+    "extra": 4875541
+  },
+  {
+    "index": 94,
+    "record_offset": 2256,
+    "patch_offset": 6587648,
+    "name": "GlobalUnlock",
+    "extra": 4875541
+  },
+  {
+    "index": 95,
+    "record_offset": 2280,
+    "patch_offset": 6587656,
+    "name": "GlobalFree",
+    "extra": 4875541
+  },
+  {
+    "index": 96,
+    "record_offset": 2304,
+    "patch_offset": 6587664,
+    "name": "MultiByteToWideChar",
+    "extra": 4875541
+  },
+  {
+    "index": 97,
+    "record_offset": 2328,
+    "patch_offset": 6587672,
+    "name": "lstrcmpiW",
+    "extra": 4875541
+  },
+  {
+    "index": 98,
+    "record_offset": 2352,
+    "patch_offset": 6587680,
+    "name": "GetDiskFreeSpaceW",
+    "extra": 4875541
+  },
+  {
+    "index": 99,
+    "record_offset": 2376,
+    "patch_offset": 6587688,
+    "name": "GetDriveTypeW",
+    "extra": 4875541
+  },
+  {
+    "index": 100,
+    "record_offset": 2400,
+    "patch_offset": 6587696,
+    "name": "GetWindowsDirectoryW",
+    "extra": 4875541
+  },
+  {
+    "index": 101,
+    "record_offset": 2424,
+    "patch_offset": 6587704,
+    "name": "WaitForMultipleObjects",
+    "extra": 4875541
+  },
+  {
+    "index": 102,
+    "record_offset": 2448,
+    "patch_offset": 6587712,
+    "name": "CreatePipe",
+    "extra": 4875541
+  },
+  {
+    "index": 103,
+    "record_offset": 2472,
+    "patch_offset": 6587720,
+    "name": "GetShortPathNameW",
+    "extra": 4875541
+  },
+  {
+    "index": 104,
+    "record_offset": 2496,
+    "patch_offset": 6587728,
+    "name": "FlushViewOfFile",
+    "extra": 4875541
+  },
+  {
+    "index": 105,
+    "record_offset": 2520,
+    "patch_offset": 6587736,
+    "name": "OpenFileMappingW",
+    "extra": 4875541
+  },
+  {
+    "index": 106,
+    "record_offset": 2544,
+    "patch_offset": 6587744,
+    "name": "GetModuleFileNameA",
+    "extra": 4875541
+  },
+  {
+    "index": 107,
+    "record_offset": 2568,
+    "patch_offset": 6587752,
+    "name": "IsBadReadPtr",
+    "extra": 4875541
+  },
+  {
+    "index": 108,
+    "record_offset": 2592,
+    "patch_offset": 6587760,
+    "name": "GlobalMemoryStatusEx",
+    "extra": 4875541
+  },
+  {
+    "index": 109,
+    "record_offset": 2616,
+    "patch_offset": 6587768,
+    "name": "SetFileTime",
+    "extra": 4875541
+  },
+  {
+    "index": 110,
+    "record_offset": 2640,
+    "patch_offset": 6587776,
+    "name": "GetACP",
+    "extra": 4875541
+  },
+  {
+    "index": 111,
+    "record_offset": 2664,
+    "patch_offset": 6587784,
+    "name": "VirtualAlloc",
+    "extra": 4875541
+  },
+  {
+    "index": 112,
+    "record_offset": 2688,
+    "patch_offset": 6587792,
+    "name": "VirtualQuery",
+    "extra": 4875541
+  },
+  {
+    "index": 113,
+    "record_offset": 2712,
+    "patch_offset": 6587800,
+    "name": "VirtualFree",
+    "extra": 4875541
+  },
+  {
+    "index": 114,
+    "record_offset": 2736,
+    "patch_offset": 6587808,
+    "name": "GetCurrentThread",
+    "extra": 4875541
+  },
+  {
+    "index": 115,
+    "record_offset": 2760,
+    "patch_offset": 6587816,
+    "name": "GetCurrentDirectoryW",
+    "extra": 4875541
+  },
+  {
+    "index": 116,
+    "record_offset": 2784,
+    "patch_offset": 6587824,
+    "name": "CreateProcessW",
+    "extra": 4875541
+  },
+  {
+    "index": 117,
+    "record_offset": 2808,
+    "patch_offset": 6587832,
+    "name": "GetDateFormatW",
+    "extra": 4875541
+  },
+  {
+    "index": 118,
+    "record_offset": 2832,
+    "patch_offset": 6587840,
+    "name": "GetTimeFormatW",
+    "extra": 4875541
+  },
+  {
+    "index": 119,
+    "record_offset": 2856,
+    "patch_offset": 6587848,
+    "name": "GetPrivateProfileStringW",
+    "extra": 4875541
+  },
+  {
+    "index": 120,
+    "record_offset": 2880,
+    "patch_offset": 6587856,
+    "name": "LocalAlloc",
+    "extra": 4875541
+  },
+  {
+    "index": 121,
+    "record_offset": 2904,
+    "patch_offset": 6587864,
+    "name": "RaiseException",
+    "extra": 4875541
+  },
+  {
+    "index": 122,
+    "record_offset": 2928,
+    "patch_offset": 6587872,
+    "name": "SystemTimeToFileTime",
+    "extra": 4875541
+  },
+  {
+    "index": 123,
+    "record_offset": 2952,
+    "patch_offset": 6587880,
+    "name": "LocalFileTimeToFileTime",
+    "extra": 4875541
+  },
+  {
+    "index": 124,
+    "record_offset": 2976,
+    "patch_offset": 6587888,
+    "name": "FileTimeToSystemTime",
+    "extra": 4875541
+  },
+  {
+    "index": 125,
+    "record_offset": 3000,
+    "patch_offset": 6587896,
+    "name": "SetEndOfFile",
+    "extra": 4875541
+  },
+  {
+    "index": 126,
+    "record_offset": 3024,
+    "patch_offset": 6587904,
+    "name": "MoveFileW",
+    "extra": 4875541
+  },
+  {
+    "index": 127,
+    "record_offset": 3048,
+    "patch_offset": 6587912,
+    "name": "SetThreadLocale",
+    "extra": 4875541
+  },
+  {
+    "index": 128,
+    "record_offset": 3072,
+    "patch_offset": 6587920,
+    "name": "SetThreadUILanguage",
+    "extra": 4875541
+  },
+  {
+    "index": 129,
+    "record_offset": 3096,
+    "patch_offset": 6587928,
+    "name": "EnumResourceLanguagesW",
+    "extra": 4875541
+  },
+  {
+    "index": 130,
+    "record_offset": 3120,
+    "patch_offset": 6587936,
+    "name": "GetSystemDefaultLCID",
+    "extra": 4875541
+  },
+  {
+    "index": 131,
+    "record_offset": 3144,
+    "patch_offset": 6587944,
+    "name": "GetLocaleInfoW",
+    "extra": 4875541
+  },
+  {
+    "index": 132,
+    "record_offset": 3168,
+    "patch_offset": 6587952,
+    "name": "MulDiv",
+    "extra": 4875541
+  },
+  {
+    "index": 133,
+    "record_offset": 3192,
+    "patch_offset": 6587960,
+    "name": "GetUserDefaultUILanguage",
+    "extra": 4875541
+  },
+  {
+    "index": 134,
+    "record_offset": 3216,
+    "patch_offset": 6587968,
+    "name": "FreeLibrary",
+    "extra": 4875541
+  },
+  {
+    "index": 135,
+    "record_offset": 3240,
+    "patch_offset": 6587976,
+    "name": "FindResourceW",
+    "extra": 4875541
+  },
+  {
+    "index": 136,
+    "record_offset": 3264,
+    "patch_offset": 6587984,
+    "name": "SizeofResource",
+    "extra": 4875541
+  },
+  {
+    "index": 137,
+    "record_offset": 3288,
+    "patch_offset": 6587992,
+    "name": "FindResourceExW",
+    "extra": 4875541
+  },
+  {
+    "index": 138,
+    "record_offset": 3312,
+    "patch_offset": 6588000,
+    "name": "LoadResource",
+    "extra": 4875541
+  },
+  {
+    "index": 139,
+    "record_offset": 3336,
+    "patch_offset": 6588008,
+    "name": "CopyFileW",
+    "extra": 4875541
+  },
+  {
+    "index": 140,
+    "record_offset": 3360,
+    "patch_offset": 6588016,
+    "name": "SetCurrentDirectoryW",
+    "extra": 4875541
+  },
+  {
+    "index": 141,
+    "record_offset": 3384,
+    "patch_offset": 6588024,
+    "name": "FlushFileBuffers",
+    "extra": 4875541
+  },
+  {
+    "index": 142,
+    "record_offset": 3408,
+    "patch_offset": 6588032,
+    "name": "HeapSize",
+    "extra": 4875541
+  },
+  {
+    "index": 143,
+    "record_offset": 3432,
+    "patch_offset": 6588040,
+    "name": "HeapFree",
+    "extra": 4875541
+  },
+  {
+    "index": 144,
+    "record_offset": 3456,
+    "patch_offset": 6588048,
+    "name": "HeapReAlloc",
+    "extra": 4875541
+  },
+  {
+    "index": 145,
+    "record_offset": 3480,
+    "patch_offset": 6588056,
+    "name": "HeapAlloc",
+    "extra": 4875541
+  },
+  {
+    "index": 146,
+    "record_offset": 3504,
+    "patch_offset": 6588064,
+    "name": "HeapDestroy",
+    "extra": 4875541
+  },
+  {
+    "index": 147,
+    "record_offset": 3528,
+    "patch_offset": 6588072,
+    "name": "HeapCreate",
+    "extra": 4875541
+  },
+  {
+    "index": 148,
+    "record_offset": 3552,
+    "patch_offset": 6588080,
+    "name": "GlobalSize",
+    "extra": 4875541
+  },
+  {
+    "index": 149,
+    "record_offset": 3576,
+    "patch_offset": 6588088,
+    "name": "ExpandEnvironmentStringsW",
+    "extra": 4875541
+  },
+  {
+    "index": 150,
+    "record_offset": 3600,
+    "patch_offset": 6588096,
+    "name": "LoadLibraryA",
+    "extra": 4875541
+  },
+  {
+    "index": 151,
+    "record_offset": 3624,
+    "patch_offset": 6588104,
+    "name": "PulseEvent",
+    "extra": 4875541
+  },
+  {
+    "index": 152,
+    "record_offset": 3648,
+    "patch_offset": 6588112,
+    "name": "SetThreadIdealProcessor",
+    "extra": 4875541
+  },
+  {
+    "index": 153,
+    "record_offset": 3672,
+    "patch_offset": 6588120,
+    "name": "SetThreadPriority",
+    "extra": 4875541
+  },
+  {
+    "index": 154,
+    "record_offset": 3696,
+    "patch_offset": 6588128,
+    "name": "SetDllDirectoryW",
+    "extra": 4875541
+  },
+  {
+    "index": 155,
+    "record_offset": 3720,
+    "patch_offset": 6588136,
+    "name": "WritePrivateProfileSectionW",
+    "extra": 4875541
+  },
+  {
+    "index": 156,
+    "record_offset": 3744,
+    "patch_offset": 6588144,
+    "name": "ReleaseMutex",
+    "extra": 4875541
+  },
+  {
+    "index": 157,
+    "record_offset": 3768,
+    "patch_offset": 6588152,
+    "name": "CreateMutexW",
+    "extra": 4875541
+  },
+  {
+    "index": 158,
+    "record_offset": 3792,
+    "patch_offset": 6588160,
+    "name": "ResumeThread",
+    "extra": 4875541
+  },
+  {
+    "index": 159,
+    "record_offset": 3816,
+    "patch_offset": 6588168,
+    "name": "GetFileSizeEx",
+    "extra": 4875541
+  },
+  {
+    "index": 160,
+    "record_offset": 3840,
+    "patch_offset": 6588176,
+    "name": "CompareFileTime",
+    "extra": 4875541
+  },
+  {
+    "index": 161,
+    "record_offset": 3864,
+    "patch_offset": 6588184,
+    "name": "GetProcessHeap",
+    "extra": 4875541
+  },
+  {
+    "index": 162,
+    "record_offset": 3888,
+    "patch_offset": 6588192,
+    "name": "GetFileTime",
+    "extra": 4875541
+  },
+  {
+    "index": 163,
+    "record_offset": 3912,
+    "patch_offset": 6588200,
+    "name": "GetSystemTime",
+    "extra": 4875541
+  },
+  {
+    "index": 164,
+    "record_offset": 3936,
+    "patch_offset": 6588208,
+    "name": "TryEnterCriticalSection",
+    "extra": 4875541
+  },
+  {
+    "index": 165,
+    "record_offset": 3960,
+    "patch_offset": 6588216,
+    "name": "lstrcmpiA",
+    "extra": 4875541
+  },
+  {
+    "index": 166,
+    "record_offset": 3984,
+    "patch_offset": 6588224,
+    "name": "QueryPerformanceFrequency",
+    "extra": 4875541
+  },
+  {
+    "index": 167,
+    "record_offset": 4008,
+    "patch_offset": 6588232,
+    "name": "LoadLibraryExW",
+    "extra": 4875541
+  },
+  {
+    "index": 168,
+    "record_offset": 4032,
+    "patch_offset": 6588240,
+    "name": "GetVersion",
+    "extra": 4875541
+  },
+  {
+    "index": 169,
+    "record_offset": 4056,
+    "patch_offset": 6588248,
+    "name": "FreeResource",
+    "extra": 4875541
+  },
+  {
+    "index": 170,
+    "record_offset": 4080,
+    "patch_offset": 6588256,
+    "name": "WritePrivateProfileStringW",
+    "extra": 4875541
+  },
+  {
+    "index": 171,
+    "record_offset": 4104,
+    "patch_offset": 6588264,
+    "name": "GetNumberFormatW",
+    "extra": 4875541
+  },
+  {
+    "index": 172,
+    "record_offset": 4128,
+    "patch_offset": 6588272,
+    "name": "FormatMessageW",
+    "extra": 4875541
+  },
+  {
+    "index": 173,
+    "record_offset": 4152,
+    "patch_offset": 6588280,
+    "name": "Sleep",
+    "extra": 4875541
+  },
+  {
+    "index": 174,
+    "record_offset": 4176,
+    "patch_offset": 6588288,
+    "name": "TerminateProcess",
+    "extra": 4875541
+  },
+  {
+    "index": 175,
+    "record_offset": 4200,
+    "patch_offset": 6588296,
+    "name": "UnhandledExceptionFilter",
+    "extra": 4875541
+  },
+  {
+    "index": 176,
+    "record_offset": 4224,
+    "patch_offset": 6588304,
+    "name": "SetUnhandledExceptionFilter",
+    "extra": 4875541
+  },
+  {
+    "index": 177,
+    "record_offset": 4248,
+    "patch_offset": 6588312,
+    "name": "IsDebuggerPresent",
+    "extra": 4875541
+  },
+  {
+    "index": 178,
+    "record_offset": 4272,
+    "patch_offset": 6588320,
+    "name": "RtlVirtualUnwind",
+    "extra": 4875541
+  },
+  {
+    "index": 179,
+    "record_offset": 4296,
+    "patch_offset": 6588328,
+    "name": "RtlLookupFunctionEntry",
+    "extra": 4875541
+  },
+  {
+    "index": 180,
+    "record_offset": 4320,
+    "patch_offset": 6588336,
+    "name": "RtlCaptureContext",
+    "extra": 4875541
+  },
+  {
+    "index": 181,
+    "record_offset": 4344,
+    "patch_offset": 6588344,
+    "name": "QueryPerformanceCounter",
+    "extra": 4875541
+  },
+  {
+    "index": 182,
+    "record_offset": 4368,
+    "patch_offset": 6588352,
+    "name": "GetTickCount",
+    "extra": 4875541
+  },
+  {
+    "index": 183,
+    "record_offset": 4392,
+    "patch_offset": 6588360,
+    "name": "GetCurrentThreadId",
+    "extra": 4875541
+  },
+  {
+    "index": 184,
+    "record_offset": 4416,
+    "patch_offset": 6588368,
+    "name": "GetSystemTimeAsFileTime",
+    "extra": 4875541
+  },
+  {
+    "index": 185,
+    "record_offset": 4440,
+    "patch_offset": 6588376,
+    "name": "LockResource",
+    "extra": 4875541
+  },
+  {
+    "index": 186,
+    "record_offset": 4464,
+    "patch_offset": 6588384,
+    "name": "GetPrivateProfileIntW",
+    "extra": 4875541
+  },
+  {
+    "index": 187,
+    "record_offset": 4488,
+    "patch_offset": 6588392,
+    "name": "LoadLibraryW",
+    "extra": 4875541
+  },
+  {
+    "index": 188,
+    "record_offset": 4512,
+    "patch_offset": 6588400,
+    "name": "CreateActCtxW",
+    "extra": 4875541
+  },
+  {
+    "index": 189,
+    "record_offset": 4536,
+    "patch_offset": 6588408,
+    "name": "ActivateActCtx",
+    "extra": 4875541
+  },
+  {
+    "index": 190,
+    "record_offset": 4560,
+    "patch_offset": 6588416,
+    "name": "DeactivateActCtx",
+    "extra": 4875541
+  },
+  {
+    "index": 191,
+    "record_offset": 4584,
+    "patch_offset": 6588424,
+    "name": "FindActCtxSectionStringW",
+    "extra": 4875541
+  },
+  {
+    "index": 192,
+    "record_offset": 4608,
+    "patch_offset": 6588432,
+    "name": "QueryActCtxW",
+    "extra": 4875541
+  },
+  {
+    "index": 193,
+    "record_offset": 4632,
+    "patch_offset": 6588440,
+    "name": "GetProcAddress",
+    "extra": 4875541
+  },
+  {
+    "index": 194,
+    "record_offset": 4656,
+    "patch_offset": 6588448,
+    "name": "SetLastError",
+    "extra": 4875541
+  },
+  {
+    "index": 195,
+    "record_offset": 4680,
+    "patch_offset": 6588456,
+    "name": "GetModuleFileNameW",
+    "extra": 4875541
+  },
+  {
+    "index": 196,
+    "record_offset": 4704,
+    "patch_offset": 6588464,
+    "name": "GetModuleHandleExW",
+    "extra": 4875541
+  },
+  {
+    "index": 197,
+    "record_offset": 4728,
+    "patch_offset": 6588472,
+    "name": "OutputDebugStringA",
+    "extra": 4875541
+  },
+  {
+    "index": 198,
+    "record_offset": 4752,
+    "patch_offset": 6588480,
+    "name": "SetEvent",
+    "extra": 4875541
+  },
+  {
+    "index": 199,
+    "record_offset": 4776,
+    "patch_offset": 6588488,
+    "name": "ResetEvent",
+    "extra": 4875541
+  },
+  {
+    "index": 200,
+    "record_offset": 4800,
+    "patch_offset": 6588496,
+    "name": "lstrcpynA",
+    "extra": 4875541
+  },
+  {
+    "index": 201,
+    "record_offset": 4824,
+    "patch_offset": 6588504,
+    "name": "GetFileSize",
+    "extra": 4875541
+  },
+  {
+    "index": 202,
+    "record_offset": 4848,
+    "patch_offset": 6588512,
+    "name": "DeleteFileW",
+    "extra": 4875541
+  },
+  {
+    "index": 203,
+    "record_offset": 4872,
+    "patch_offset": 6588520,
+    "name": "GlobalReAlloc",
+    "extra": 4875541
+  },
+  {
+    "index": 204,
+    "record_offset": 4896,
+    "patch_offset": 6588528,
+    "name": "CreateThread",
+    "extra": 4875541
+  },
+  {
+    "index": 205,
+    "record_offset": 4920,
+    "patch_offset": 6588536,
+    "name": "CreateEventW",
+    "extra": 4875541
+  },
+  {
+    "index": 206,
+    "record_offset": 4944,
+    "patch_offset": 6588544,
+    "name": "TerminateThread",
+    "extra": 4875541
+  },
+  {
+    "index": 207,
+    "record_offset": 4968,
+    "patch_offset": 6588552,
+    "name": "GetModuleHandleW",
+    "extra": 4875541
+  },
+  {
+    "index": 208,
+    "record_offset": 4992,
+    "patch_offset": 6588560,
+    "name": "GetSystemInfo",
+    "extra": 4875541
+  },
+  {
+    "index": 209,
+    "record_offset": 5016,
+    "patch_offset": 6588568,
+    "name": "GetNativeSystemInfo",
+    "extra": 4875541
+  },
+  {
+    "index": 210,
+    "record_offset": 5040,
+    "patch_offset": 6588576,
+    "name": "GetFileAttributesW",
+    "extra": 4875541
+  },
+  {
+    "index": 211,
+    "record_offset": 5064,
+    "patch_offset": 6588584,
+    "name": "FileTimeToDosDateTime",
+    "extra": 4875541
+  },
+  {
+    "index": 212,
+    "record_offset": 5088,
+    "patch_offset": 6588592,
+    "name": "FileTimeToLocalFileTime",
+    "extra": 4875541
+  },
+  {
+    "index": 213,
+    "record_offset": 5112,
+    "patch_offset": 6588600,
+    "name": "GetFileInformationByHandle",
+    "extra": 4875541
+  },
+  {
+    "index": 214,
+    "record_offset": 5136,
+    "patch_offset": 6588608,
+    "name": "GetLocalTime",
+    "extra": 4875541
+  },
+  {
+    "index": 215,
+    "record_offset": 5160,
+    "patch_offset": 6588616,
+    "name": "ReadFile",
+    "extra": 4875541
+  },
+  {
+    "index": 216,
+    "record_offset": 5184,
+    "patch_offset": 6588624,
+    "name": "DeviceIoControl",
+    "extra": 4875541
+  },
+  {
+    "index": 217,
+    "record_offset": 5208,
+    "patch_offset": 6588632,
+    "name": "GetLongPathNameW",
+    "extra": 4875541
+  },
+  {
+    "index": 218,
+    "record_offset": 5232,
+    "patch_offset": 6588640,
+    "name": "GetFullPathNameW",
+    "extra": 4875541
+  },
+  {
+    "index": 219,
+    "record_offset": 5256,
+    "patch_offset": 6588648,
+    "name": "GetTempPathW",
+    "extra": 4875541
+  },
+  {
+    "index": 220,
+    "record_offset": 5280,
+    "patch_offset": 6588656,
+    "name": "SetFilePointer",
+    "extra": 4875541
+  },
+  {
+    "index": 221,
+    "record_offset": 5304,
+    "patch_offset": 6588664,
+    "name": "GetDiskFreeSpaceExW",
+    "extra": 4875541
+  },
+  {
+    "index": 222,
+    "record_offset": 5328,
+    "patch_offset": 6588672,
+    "name": "CreateDirectoryW",
+    "extra": 4875541
+  },
+  {
+    "index": 223,
+    "record_offset": 5352,
+    "patch_offset": 6588680,
+    "name": "FindClose",
+    "extra": 4875541
+  },
+  {
+    "index": 224,
+    "record_offset": 5376,
+    "patch_offset": 6588688,
+    "name": "FindNextFileW",
+    "extra": 4875541
+  },
+  {
+    "index": 225,
+    "record_offset": 5400,
+    "patch_offset": 6588696,
+    "name": "SetFileAttributesW",
+    "extra": 4875541
+  },
+  {
+    "index": 226,
+    "record_offset": 5424,
+    "patch_offset": 6588704,
+    "name": "FindFirstFileW",
+    "extra": 4875541
+  },
+  {
+    "index": 227,
+    "record_offset": 5448,
+    "patch_offset": 6588712,
+    "name": "RemoveDirectoryW",
+    "extra": 4875541
+  },
+  {
+    "index": 228,
+    "record_offset": 5472,
+    "patch_offset": 6588720,
+    "name": "MoveFileExW",
+    "extra": 4875541
+  },
+  {
+    "index": 229,
+    "record_offset": 5496,
+    "patch_offset": 6590512,
+    "name": "BringWindowToTop",
+    "extra": 4877956
+  },
+  {
+    "index": 230,
+    "record_offset": 5520,
+    "patch_offset": 6590520,
+    "name": "MonitorFromWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 231,
+    "record_offset": 5544,
+    "patch_offset": 6590528,
+    "name": "MonitorFromPoint",
+    "extra": 4877956
+  },
+  {
+    "index": 232,
+    "record_offset": 5568,
+    "patch_offset": 6590536,
+    "name": "MonitorFromRect",
+    "extra": 4877956
+  },
+  {
+    "index": 233,
+    "record_offset": 5592,
+    "patch_offset": 6590544,
+    "name": "GetWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 234,
+    "record_offset": 5616,
+    "patch_offset": 6590552,
+    "name": "GetWindowTextLengthW",
+    "extra": 4877956
+  },
+  {
+    "index": 235,
+    "record_offset": 5640,
+    "patch_offset": 6590560,
+    "name": "SetRect",
+    "extra": 4877956
+  },
+  {
+    "index": 236,
+    "record_offset": 5664,
+    "patch_offset": 6590568,
+    "name": "ClientToScreen",
+    "extra": 4877956
+  },
+  {
+    "index": 237,
+    "record_offset": 5688,
+    "patch_offset": 6590576,
+    "name": "GetWindowDC",
+    "extra": 4877956
+  },
+  {
+    "index": 238,
+    "record_offset": 5712,
+    "patch_offset": 6590584,
+    "name": "UnionRect",
+    "extra": 4877956
+  },
+  {
+    "index": 239,
+    "record_offset": 5736,
+    "patch_offset": 6590592,
+    "name": "RegisterWindowMessageW",
+    "extra": 4877956
+  },
+  {
+    "index": 240,
+    "record_offset": 5760,
+    "patch_offset": 6590600,
+    "name": "GetWindowThreadProcessId",
+    "extra": 4877956
+  },
+  {
+    "index": 241,
+    "record_offset": 5784,
+    "patch_offset": 6590608,
+    "name": "GetCapture",
+    "extra": 4877956
+  },
+  {
+    "index": 242,
+    "record_offset": 5808,
+    "patch_offset": 6590616,
+    "name": "SetClassLongPtrW",
+    "extra": 4877956
+  },
+  {
+    "index": 243,
+    "record_offset": 5832,
+    "patch_offset": 6590624,
+    "name": "GetScrollRange",
+    "extra": 4877956
+  },
+  {
+    "index": 244,
+    "record_offset": 5856,
+    "patch_offset": 6590632,
+    "name": "SetWindowRgn",
+    "extra": 4877956
+  },
+  {
+    "index": 245,
+    "record_offset": 5880,
+    "patch_offset": 6590640,
+    "name": "DrawIconEx",
+    "extra": 4877956
+  },
+  {
+    "index": 246,
+    "record_offset": 5904,
+    "patch_offset": 6590648,
+    "name": "IsWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 247,
+    "record_offset": 5928,
+    "patch_offset": 6590656,
+    "name": "ChildWindowFromPointEx",
+    "extra": 4877956
+  },
+  {
+    "index": 248,
+    "record_offset": 5952,
+    "patch_offset": 6590664,
+    "name": "IsChild",
+    "extra": 4877956
+  },
+  {
+    "index": 249,
+    "record_offset": 5976,
+    "patch_offset": 6590672,
+    "name": "MoveWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 250,
+    "record_offset": 6000,
+    "patch_offset": 6590680,
+    "name": "CreateIconFromResourceEx",
+    "extra": 4877956
+  },
+  {
+    "index": 251,
+    "record_offset": 6024,
+    "patch_offset": 6590688,
+    "name": "LookupIconIdFromDirectoryEx",
+    "extra": 4877956
+  },
+  {
+    "index": 252,
+    "record_offset": 6048,
+    "patch_offset": 6590696,
+    "name": "DestroyCursor",
+    "extra": 4877956
+  },
+  {
+    "index": 253,
+    "record_offset": 6072,
+    "patch_offset": 6590704,
+    "name": "SetCursorPos",
+    "extra": 4877956
+  },
+  {
+    "index": 254,
+    "record_offset": 6096,
+    "patch_offset": 6590712,
+    "name": "GetMessageTime",
+    "extra": 4877956
+  },
+  {
+    "index": 255,
+    "record_offset": 6120,
+    "patch_offset": 6590720,
+    "name": "GetCursor",
+    "extra": 4877956
+  },
+  {
+    "index": 256,
+    "record_offset": 6144,
+    "patch_offset": 6590728,
+    "name": "RemovePropW",
+    "extra": 4877956
+  },
+  {
+    "index": 257,
+    "record_offset": 6168,
+    "patch_offset": 6590736,
+    "name": "GetPropW",
+    "extra": 4877956
+  },
+  {
+    "index": 258,
+    "record_offset": 6192,
+    "patch_offset": 6590744,
+    "name": "SetPropW",
+    "extra": 4877956
+  },
+  {
+    "index": 259,
+    "record_offset": 6216,
+    "patch_offset": 6590752,
+    "name": "DestroyMenu",
+    "extra": 4877956
+  },
+  {
+    "index": 260,
+    "record_offset": 6240,
+    "patch_offset": 6590760,
+    "name": "RemoveMenu",
+    "extra": 4877956
+  },
+  {
+    "index": 261,
+    "record_offset": 6264,
+    "patch_offset": 6590768,
+    "name": "TrackPopupMenu",
+    "extra": 4877956
+  },
+  {
+    "index": 262,
+    "record_offset": 6288,
+    "patch_offset": 6590776,
+    "name": "AppendMenuW",
+    "extra": 4877956
+  },
+  {
+    "index": 263,
+    "record_offset": 6312,
+    "patch_offset": 6590784,
+    "name": "CreatePopupMenu",
+    "extra": 4877956
+  },
+  {
+    "index": 264,
+    "record_offset": 6336,
+    "patch_offset": 6590792,
+    "name": "GetMessageW",
+    "extra": 4877956
+  },
+  {
+    "index": 265,
+    "record_offset": 6360,
+    "patch_offset": 6590800,
+    "name": "DrawFocusRect",
+    "extra": 4877956
+  },
+  {
+    "index": 266,
+    "record_offset": 6384,
+    "patch_offset": 6590808,
+    "name": "GetDCEx",
+    "extra": 4877956
+  },
+  {
+    "index": 267,
+    "record_offset": 6408,
+    "patch_offset": 6590816,
+    "name": "CloseClipboard",
+    "extra": 4877956
+  },
+  {
+    "index": 268,
+    "record_offset": 6432,
+    "patch_offset": 6590824,
+    "name": "SetClipboardData",
+    "extra": 4877956
+  },
+  {
+    "index": 269,
+    "record_offset": 6456,
+    "patch_offset": 6590832,
+    "name": "EmptyClipboard",
+    "extra": 4877956
+  },
+  {
+    "index": 270,
+    "record_offset": 6480,
+    "patch_offset": 6590840,
+    "name": "GetClipboardData",
+    "extra": 4877956
+  },
+  {
+    "index": 271,
+    "record_offset": 6504,
+    "patch_offset": 6590848,
+    "name": "OpenClipboard",
+    "extra": 4877956
+  },
+  {
+    "index": 272,
+    "record_offset": 6528,
+    "patch_offset": 6590856,
+    "name": "GrayStringW",
+    "extra": 4877956
+  },
+  {
+    "index": 273,
+    "record_offset": 6552,
+    "patch_offset": 6590864,
+    "name": "CheckMenuItem",
+    "extra": 4877956
+  },
+  {
+    "index": 274,
+    "record_offset": 6576,
+    "patch_offset": 6590872,
+    "name": "CheckMenuRadioItem",
+    "extra": 4877956
+  },
+  {
+    "index": 275,
+    "record_offset": 6600,
+    "patch_offset": 6590880,
+    "name": "WinHelpW",
+    "extra": 4877956
+  },
+  {
+    "index": 276,
+    "record_offset": 6624,
+    "patch_offset": 6590888,
+    "name": "WaitMessage",
+    "extra": 4877956
+  },
+  {
+    "index": 277,
+    "record_offset": 6648,
+    "patch_offset": 6590896,
+    "name": "GetDoubleClickTime",
+    "extra": 4877956
+  },
+  {
+    "index": 278,
+    "record_offset": 6672,
+    "patch_offset": 6590904,
+    "name": "MessageBeep",
+    "extra": 4877956
+  },
+  {
+    "index": 279,
+    "record_offset": 6696,
+    "patch_offset": 6590912,
+    "name": "ClipCursor",
+    "extra": 4877956
+  },
+  {
+    "index": 280,
+    "record_offset": 6720,
+    "patch_offset": 6590920,
+    "name": "SetForegroundWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 281,
+    "record_offset": 6744,
+    "patch_offset": 6590928,
+    "name": "IsIconic",
+    "extra": 4877956
+  },
+  {
+    "index": 282,
+    "record_offset": 6768,
+    "patch_offset": 6590936,
+    "name": "FindWindowW",
+    "extra": 4877956
+  },
+  {
+    "index": 283,
+    "record_offset": 6792,
+    "patch_offset": 6590944,
+    "name": "GetWindowPlacement",
+    "extra": 4877956
+  },
+  {
+    "index": 284,
+    "record_offset": 6816,
+    "patch_offset": 6590952,
+    "name": "SetWindowPlacement",
+    "extra": 4877956
+  },
+  {
+    "index": 285,
+    "record_offset": 6840,
+    "patch_offset": 6590960,
+    "name": "SetScrollInfo",
+    "extra": 4877956
+  },
+  {
+    "index": 286,
+    "record_offset": 6864,
+    "patch_offset": 6590968,
+    "name": "GetScrollInfo",
+    "extra": 4877956
+  },
+  {
+    "index": 287,
+    "record_offset": 6888,
+    "patch_offset": 6590976,
+    "name": "ScrollWindowEx",
+    "extra": 4877956
+  },
+  {
+    "index": 288,
+    "record_offset": 6912,
+    "patch_offset": 6590984,
+    "name": "EnableScrollBar",
+    "extra": 4877956
+  },
+  {
+    "index": 289,
+    "record_offset": 6936,
+    "patch_offset": 6590992,
+    "name": "IsClipboardFormatAvailable",
+    "extra": 4877956
+  },
+  {
+    "index": 290,
+    "record_offset": 6960,
+    "patch_offset": 6591000,
+    "name": "MsgWaitForMultipleObjectsEx",
+    "extra": 4877956
+  },
+  {
+    "index": 291,
+    "record_offset": 6984,
+    "patch_offset": 6591008,
+    "name": "wsprintfA",
+    "extra": 4877956
+  },
+  {
+    "index": 292,
+    "record_offset": 7008,
+    "patch_offset": 6591016,
+    "name": "SetCapture",
+    "extra": 4877956
+  },
+  {
+    "index": 293,
+    "record_offset": 7032,
+    "patch_offset": 6591024,
+    "name": "ReleaseCapture",
+    "extra": 4877956
+  },
+  {
+    "index": 294,
+    "record_offset": 7056,
+    "patch_offset": 6591032,
+    "name": "SetActiveWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 295,
+    "record_offset": 7080,
+    "patch_offset": 6591040,
+    "name": "PeekMessageW",
+    "extra": 4877956
+  },
+  {
+    "index": 296,
+    "record_offset": 7104,
+    "patch_offset": 6591048,
+    "name": "PostMessageW",
+    "extra": 4877956
+  },
+  {
+    "index": 297,
+    "record_offset": 7128,
+    "patch_offset": 6591056,
+    "name": "ShowWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 298,
+    "record_offset": 7152,
+    "patch_offset": 6591064,
+    "name": "GetWindowRect",
+    "extra": 4877956
+  },
+  {
+    "index": 299,
+    "record_offset": 7176,
+    "patch_offset": 6591072,
+    "name": "SetWindowPos",
+    "extra": 4877956
+  },
+  {
+    "index": 300,
+    "record_offset": 7200,
+    "patch_offset": 6591080,
+    "name": "IntersectRect",
+    "extra": 4877956
+  },
+  {
+    "index": 301,
+    "record_offset": 7224,
+    "patch_offset": 6591088,
+    "name": "GetSysColor",
+    "extra": 4877956
+  },
+  {
+    "index": 302,
+    "record_offset": 7248,
+    "patch_offset": 6591096,
+    "name": "MapWindowPoints",
+    "extra": 4877956
+  },
+  {
+    "index": 303,
+    "record_offset": 7272,
+    "patch_offset": 6591104,
+    "name": "GetParent",
+    "extra": 4877956
+  },
+  {
+    "index": 304,
+    "record_offset": 7296,
+    "patch_offset": 6591112,
+    "name": "EnableWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 305,
+    "record_offset": 7320,
+    "patch_offset": 6591120,
+    "name": "EndDeferWindowPos",
+    "extra": 4877956
+  },
+  {
+    "index": 306,
+    "record_offset": 7344,
+    "patch_offset": 6591128,
+    "name": "DeferWindowPos",
+    "extra": 4877956
+  },
+  {
+    "index": 307,
+    "record_offset": 7368,
+    "patch_offset": 6591136,
+    "name": "BeginDeferWindowPos",
+    "extra": 4877956
+  },
+  {
+    "index": 308,
+    "record_offset": 7392,
+    "patch_offset": 6591144,
+    "name": "GetFocus",
+    "extra": 4877956
+  },
+  {
+    "index": 309,
+    "record_offset": 7416,
+    "patch_offset": 6591152,
+    "name": "RegisterClassW",
+    "extra": 4877956
+  },
+  {
+    "index": 310,
+    "record_offset": 7440,
+    "patch_offset": 6591160,
+    "name": "UnregisterClassW",
+    "extra": 4877956
+  },
+  {
+    "index": 311,
+    "record_offset": 7464,
+    "patch_offset": 6591168,
+    "name": "SetFocus",
+    "extra": 4877956
+  },
+  {
+    "index": 312,
+    "record_offset": 7488,
+    "patch_offset": 6591176,
+    "name": "IsWindowVisible",
+    "extra": 4877956
+  },
+  {
+    "index": 313,
+    "record_offset": 7512,
+    "patch_offset": 6591184,
+    "name": "GetWindowLongPtrW",
+    "extra": 4877956
+  },
+  {
+    "index": 314,
+    "record_offset": 7536,
+    "patch_offset": 6591192,
+    "name": "SetWindowLongPtrW",
+    "extra": 4877956
+  },
+  {
+    "index": 315,
+    "record_offset": 7560,
+    "patch_offset": 6591200,
+    "name": "GetClientRect",
+    "extra": 4877956
+  },
+  {
+    "index": 316,
+    "record_offset": 7584,
+    "patch_offset": 6591208,
+    "name": "GetSystemMetrics",
+    "extra": 4877956
+  },
+  {
+    "index": 317,
+    "record_offset": 7608,
+    "patch_offset": 6591216,
+    "name": "GetMessagePos",
+    "extra": 4877956
+  },
+  {
+    "index": 318,
+    "record_offset": 7632,
+    "patch_offset": 6591224,
+    "name": "GetKeyState",
+    "extra": 4877956
+  },
+  {
+    "index": 319,
+    "record_offset": 7656,
+    "patch_offset": 6591232,
+    "name": "WindowFromPoint",
+    "extra": 4877956
+  },
+  {
+    "index": 320,
+    "record_offset": 7680,
+    "patch_offset": 6591240,
+    "name": "GetCursorPos",
+    "extra": 4877956
+  },
+  {
+    "index": 321,
+    "record_offset": 7704,
+    "patch_offset": 6591248,
+    "name": "IsWindowEnabled",
+    "extra": 4877956
+  },
+  {
+    "index": 322,
+    "record_offset": 7728,
+    "patch_offset": 6591256,
+    "name": "GetDlgCtrlID",
+    "extra": 4877956
+  },
+  {
+    "index": 323,
+    "record_offset": 7752,
+    "patch_offset": 6591264,
+    "name": "DefWindowProcW",
+    "extra": 4877956
+  },
+  {
+    "index": 324,
+    "record_offset": 7776,
+    "patch_offset": 6591272,
+    "name": "GetMonitorInfoW",
+    "extra": 4877956
+  },
+  {
+    "index": 325,
+    "record_offset": 7800,
+    "patch_offset": 6591280,
+    "name": "EnumDisplayMonitors",
+    "extra": 4877956
+  },
+  {
+    "index": 326,
+    "record_offset": 7824,
+    "patch_offset": 6591288,
+    "name": "CharNextA",
+    "extra": 4877956
+  },
+  {
+    "index": 327,
+    "record_offset": 7848,
+    "patch_offset": 6591296,
+    "name": "CharNextW",
+    "extra": 4877956
+  },
+  {
+    "index": 328,
+    "record_offset": 7872,
+    "patch_offset": 6591304,
+    "name": "DrawTextW",
+    "extra": 4877956
+  },
+  {
+    "index": 329,
+    "record_offset": 7896,
+    "patch_offset": 6591312,
+    "name": "CreateWindowExW",
+    "extra": 4877956
+  },
+  {
+    "index": 330,
+    "record_offset": 7920,
+    "patch_offset": 6591320,
+    "name": "DialogBoxIndirectParamW",
+    "extra": 4877956
+  },
+  {
+    "index": 331,
+    "record_offset": 7944,
+    "patch_offset": 6591328,
+    "name": "UnhookWindowsHookEx",
+    "extra": 4877956
+  },
+  {
+    "index": 332,
+    "record_offset": 7968,
+    "patch_offset": 6591336,
+    "name": "CallNextHookEx",
+    "extra": 4877956
+  },
+  {
+    "index": 333,
+    "record_offset": 7992,
+    "patch_offset": 6591344,
+    "name": "GetWindowTextW",
+    "extra": 4877956
+  },
+  {
+    "index": 334,
+    "record_offset": 8016,
+    "patch_offset": 6591352,
+    "name": "GetClassNameW",
+    "extra": 4877956
+  },
+  {
+    "index": 335,
+    "record_offset": 8040,
+    "patch_offset": 6591360,
+    "name": "GetActiveWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 336,
+    "record_offset": 8064,
+    "patch_offset": 6591368,
+    "name": "IsDialogMessageW",
+    "extra": 4877956
+  },
+  {
+    "index": 337,
+    "record_offset": 8088,
+    "patch_offset": 6591376,
+    "name": "TranslateMessage",
+    "extra": 4877956
+  },
+  {
+    "index": 338,
+    "record_offset": 8112,
+    "patch_offset": 6591384,
+    "name": "DispatchMessageW",
+    "extra": 4877956
+  },
+  {
+    "index": 339,
+    "record_offset": 8136,
+    "patch_offset": 6591392,
+    "name": "MsgWaitForMultipleObjects",
+    "extra": 4877956
+  },
+  {
+    "index": 340,
+    "record_offset": 8160,
+    "patch_offset": 6591400,
+    "name": "DestroyIcon",
+    "extra": 4877956
+  },
+  {
+    "index": 341,
+    "record_offset": 8184,
+    "patch_offset": 6591408,
+    "name": "CharUpperW",
+    "extra": 4877956
+  },
+  {
+    "index": 342,
+    "record_offset": 8208,
+    "patch_offset": 6591416,
+    "name": "IsCharLowerW",
+    "extra": 4877956
+  },
+  {
+    "index": 343,
+    "record_offset": 8232,
+    "patch_offset": 6591424,
+    "name": "CharLowerW",
+    "extra": 4877956
+  },
+  {
+    "index": 344,
+    "record_offset": 8256,
+    "patch_offset": 6591432,
+    "name": "GetAsyncKeyState",
+    "extra": 4877956
+  },
+  {
+    "index": 345,
+    "record_offset": 8280,
+    "patch_offset": 6591440,
+    "name": "ScreenToClient",
+    "extra": 4877956
+  },
+  {
+    "index": 346,
+    "record_offset": 8304,
+    "patch_offset": 6591448,
+    "name": "CallWindowProcW",
+    "extra": 4877956
+  },
+  {
+    "index": 347,
+    "record_offset": 8328,
+    "patch_offset": 6591456,
+    "name": "SetParent",
+    "extra": 4877956
+  },
+  {
+    "index": 348,
+    "record_offset": 8352,
+    "patch_offset": 6591464,
+    "name": "GetDlgItemTextW",
+    "extra": 4877956
+  },
+  {
+    "index": 349,
+    "record_offset": 8376,
+    "patch_offset": 6591472,
+    "name": "FindWindowExW",
+    "extra": 4877956
+  },
+  {
+    "index": 350,
+    "record_offset": 8400,
+    "patch_offset": 6591480,
+    "name": "FrameRect",
+    "extra": 4877956
+  },
+  {
+    "index": 351,
+    "record_offset": 8424,
+    "patch_offset": 6591488,
+    "name": "DrawTextExW",
+    "extra": 4877956
+  },
+  {
+    "index": 352,
+    "record_offset": 8448,
+    "patch_offset": 6591496,
+    "name": "DrawEdge",
+    "extra": 4877956
+  },
+  {
+    "index": 353,
+    "record_offset": 8472,
+    "patch_offset": 6591504,
+    "name": "DrawFrameControl",
+    "extra": 4877956
+  },
+  {
+    "index": 354,
+    "record_offset": 8496,
+    "patch_offset": 6591512,
+    "name": "GetClassInfoW",
+    "extra": 4877956
+  },
+  {
+    "index": 355,
+    "record_offset": 8520,
+    "patch_offset": 6591520,
+    "name": "FillRect",
+    "extra": 4877956
+  },
+  {
+    "index": 356,
+    "record_offset": 8544,
+    "patch_offset": 6591528,
+    "name": "CreateCaret",
+    "extra": 4877956
+  },
+  {
+    "index": 357,
+    "record_offset": 8568,
+    "patch_offset": 6591536,
+    "name": "SetCaretPos",
+    "extra": 4877956
+  },
+  {
+    "index": 358,
+    "record_offset": 8592,
+    "patch_offset": 6591544,
+    "name": "GetKeyNameTextW",
+    "extra": 4877956
+  },
+  {
+    "index": 359,
+    "record_offset": 8616,
+    "patch_offset": 6591552,
+    "name": "HideCaret",
+    "extra": 4877956
+  },
+  {
+    "index": 360,
+    "record_offset": 8640,
+    "patch_offset": 6591560,
+    "name": "ShowCaret",
+    "extra": 4877956
+  },
+  {
+    "index": 361,
+    "record_offset": 8664,
+    "patch_offset": 6591568,
+    "name": "DestroyCaret",
+    "extra": 4877956
+  },
+  {
+    "index": 362,
+    "record_offset": 8688,
+    "patch_offset": 6591576,
+    "name": "InvalidateRect",
+    "extra": 4877956
+  },
+  {
+    "index": 363,
+    "record_offset": 8712,
+    "patch_offset": 6591584,
+    "name": "UpdateWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 364,
+    "record_offset": 8736,
+    "patch_offset": 6591592,
+    "name": "SetTimer",
+    "extra": 4877956
+  },
+  {
+    "index": 365,
+    "record_offset": 8760,
+    "patch_offset": 6591600,
+    "name": "KillTimer",
+    "extra": 4877956
+  },
+  {
+    "index": 366,
+    "record_offset": 8784,
+    "patch_offset": 6591608,
+    "name": "BeginPaint",
+    "extra": 4877956
+  },
+  {
+    "index": 367,
+    "record_offset": 8808,
+    "patch_offset": 6591616,
+    "name": "EndPaint",
+    "extra": 4877956
+  },
+  {
+    "index": 368,
+    "record_offset": 8832,
+    "patch_offset": 6591624,
+    "name": "GetMenu",
+    "extra": 4877956
+  },
+  {
+    "index": 369,
+    "record_offset": 8856,
+    "patch_offset": 6591632,
+    "name": "DrawMenuBar",
+    "extra": 4877956
+  },
+  {
+    "index": 370,
+    "record_offset": 8880,
+    "patch_offset": 6591640,
+    "name": "SetMenuItemInfoW",
+    "extra": 4877956
+  },
+  {
+    "index": 371,
+    "record_offset": 8904,
+    "patch_offset": 6591648,
+    "name": "SendMessageW",
+    "extra": 4877956
+  },
+  {
+    "index": 372,
+    "record_offset": 8928,
+    "patch_offset": 6591656,
+    "name": "GetDC",
+    "extra": 4877956
+  },
+  {
+    "index": 373,
+    "record_offset": 8952,
+    "patch_offset": 6591664,
+    "name": "ReleaseDC",
+    "extra": 4877956
+  },
+  {
+    "index": 374,
+    "record_offset": 8976,
+    "patch_offset": 6591672,
+    "name": "wsprintfW",
+    "extra": 4877956
+  },
+  {
+    "index": 375,
+    "record_offset": 9000,
+    "patch_offset": 6591680,
+    "name": "TranslateAcceleratorW",
+    "extra": 4877956
+  },
+  {
+    "index": 376,
+    "record_offset": 9024,
+    "patch_offset": 6591688,
+    "name": "InsertMenuItemW",
+    "extra": 4877956
+  },
+  {
+    "index": 377,
+    "record_offset": 9048,
+    "patch_offset": 6591696,
+    "name": "MapVirtualKeyW",
+    "extra": 4877956
+  },
+  {
+    "index": 378,
+    "record_offset": 9072,
+    "patch_offset": 6591704,
+    "name": "GetSysColorBrush",
+    "extra": 4877956
+  },
+  {
+    "index": 379,
+    "record_offset": 9096,
+    "patch_offset": 6591712,
+    "name": "SystemParametersInfoW",
+    "extra": 4877956
+  },
+  {
+    "index": 380,
+    "record_offset": 9120,
+    "patch_offset": 6591720,
+    "name": "SetCursor",
+    "extra": 4877956
+  },
+  {
+    "index": 381,
+    "record_offset": 9144,
+    "patch_offset": 6591728,
+    "name": "GetDesktopWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 382,
+    "record_offset": 9168,
+    "patch_offset": 6591736,
+    "name": "DestroyWindow",
+    "extra": 4877956
+  },
+  {
+    "index": 383,
+    "record_offset": 9192,
+    "patch_offset": 6591744,
+    "name": "LoadStringW",
+    "extra": 4877956
+  },
+  {
+    "index": 384,
+    "record_offset": 9216,
+    "patch_offset": 6591752,
+    "name": "LoadMenuW",
+    "extra": 4877956
+  },
+  {
+    "index": 385,
+    "record_offset": 9240,
+    "patch_offset": 6591760,
+    "name": "SetProcessDefaultLayout",
+    "extra": 4877956
+  },
+  {
+    "index": 386,
+    "record_offset": 9264,
+    "patch_offset": 6591768,
+    "name": "LoadImageW",
+    "extra": 4877956
+  },
+  {
+    "index": 387,
+    "record_offset": 9288,
+    "patch_offset": 6591776,
+    "name": "LoadIconW",
+    "extra": 4877956
+  },
+  {
+    "index": 388,
+    "record_offset": 9312,
+    "patch_offset": 6591784,
+    "name": "DialogBoxParamW",
+    "extra": 4877956
+  },
+  {
+    "index": 389,
+    "record_offset": 9336,
+    "patch_offset": 6591792,
+    "name": "LoadCursorW",
+    "extra": 4877956
+  },
+  {
+    "index": 390,
+    "record_offset": 9360,
+    "patch_offset": 6591800,
+    "name": "LoadBitmapW",
+    "extra": 4877956
+  },
+  {
+    "index": 391,
+    "record_offset": 9384,
+    "patch_offset": 6591808,
+    "name": "CreateDialogIndirectParamW",
+    "extra": 4877956
+  },
+  {
+    "index": 392,
+    "record_offset": 9408,
+    "patch_offset": 6591816,
+    "name": "CreateDialogParamW",
+    "extra": 4877956
+  },
+  {
+    "index": 393,
+    "record_offset": 9432,
+    "patch_offset": 6591824,
+    "name": "GetMenuItemInfoW",
+    "extra": 4877956
+  },
+  {
+    "index": 394,
+    "record_offset": 9456,
+    "patch_offset": 6591832,
+    "name": "GetMenuStringW",
+    "extra": 4877956
+  },
+  {
+    "index": 395,
+    "record_offset": 9480,
+    "patch_offset": 6591840,
+    "name": "ModifyMenuW",
+    "extra": 4877956
+  },
+  {
+    "index": 396,
+    "record_offset": 9504,
+    "patch_offset": 6591848,
+    "name": "GetMenuState",
+    "extra": 4877956
+  },
+  {
+    "index": 397,
+    "record_offset": 9528,
+    "patch_offset": 6591856,
+    "name": "DeleteMenu",
+    "extra": 4877956
+  },
+  {
+    "index": 398,
+    "record_offset": 9552,
+    "patch_offset": 6591864,
+    "name": "GetMenuItemCount",
+    "extra": 4877956
+  },
+  {
+    "index": 399,
+    "record_offset": 9576,
+    "patch_offset": 6591872,
+    "name": "GetSubMenu",
+    "extra": 4877956
+  },
+  {
+    "index": 400,
+    "record_offset": 9600,
+    "patch_offset": 6591880,
+    "name": "GetMenuItemID",
+    "extra": 4877956
+  },
+  {
+    "index": 401,
+    "record_offset": 9624,
+    "patch_offset": 6591888,
+    "name": "LoadMenuIndirectW",
+    "extra": 4877956
+  },
+  {
+    "index": 402,
+    "record_offset": 9648,
+    "patch_offset": 6591896,
+    "name": "CreateAcceleratorTableW",
+    "extra": 4877956
+  },
+  {
+    "index": 403,
+    "record_offset": 9672,
+    "patch_offset": 6591904,
+    "name": "LoadAcceleratorsW",
+    "extra": 4877956
+  },
+  {
+    "index": 404,
+    "record_offset": 9696,
+    "patch_offset": 6591912,
+    "name": "IsDlgButtonChecked",
+    "extra": 4877956
+  },
+  {
+    "index": 405,
+    "record_offset": 9720,
+    "patch_offset": 6591920,
+    "name": "EndDialog",
+    "extra": 4877956
+  },
+  {
+    "index": 406,
+    "record_offset": 9744,
+    "patch_offset": 6591928,
+    "name": "SetWindowTextW",
+    "extra": 4877956
+  },
+  {
+    "index": 407,
+    "record_offset": 9768,
+    "patch_offset": 6591936,
+    "name": "GetDlgItem",
+    "extra": 4877956
+  },
+  {
+    "index": 408,
+    "record_offset": 9792,
+    "patch_offset": 6591944,
+    "name": "GetSystemMenu",
+    "extra": 4877956
+  },
+  {
+    "index": 409,
+    "record_offset": 9816,
+    "patch_offset": 6591952,
+    "name": "EnableMenuItem",
+    "extra": 4877956
+  },
+  {
+    "index": 410,
+    "record_offset": 9840,
+    "patch_offset": 6591960,
+    "name": "SetDlgItemTextW",
+    "extra": 4877956
+  },
+  {
+    "index": 411,
+    "record_offset": 9864,
+    "patch_offset": 6591968,
+    "name": "CheckDlgButton",
+    "extra": 4877956
+  },
+  {
+    "index": 412,
+    "record_offset": 9888,
+    "patch_offset": 6591976,
+    "name": "GetLastActivePopup",
+    "extra": 4877956
+  },
+  {
+    "index": 413,
+    "record_offset": 9912,
+    "patch_offset": 6591984,
+    "name": "SetWindowsHookExW",
+    "extra": 4877956
+  },
+  {
+    "index": 414,
+    "record_offset": 9936,
+    "patch_offset": 6591992,
+    "name": "MessageBoxW",
+    "extra": 4877956
+  },
+  {
+    "index": 415,
+    "record_offset": 9960,
+    "patch_offset": 6592000,
+    "name": "SetMenuDefaultItem",
+    "extra": 4877956
+  },
+  {
+    "index": 416,
+    "record_offset": 9984,
+    "patch_offset": 6586584,
+    "name": "CreateDCW",
+    "extra": 4880642
+  },
+  {
+    "index": 417,
+    "record_offset": 10008,
+    "patch_offset": 6586592,
+    "name": "DeleteDC",
+    "extra": 4880642
+  },
+  {
+    "index": 418,
+    "record_offset": 10032,
+    "patch_offset": 6586600,
+    "name": "GetDeviceCaps",
+    "extra": 4880642
+  },
+  {
+    "index": 419,
+    "record_offset": 10056,
+    "patch_offset": 6586608,
+    "name": "SetBkColor",
+    "extra": 4880642
+  },
+  {
+    "index": 420,
+    "record_offset": 10080,
+    "patch_offset": 6586616,
+    "name": "ExtTextOutW",
+    "extra": 4880642
+  },
+  {
+    "index": 421,
+    "record_offset": 10104,
+    "patch_offset": 6586624,
+    "name": "MoveToEx",
+    "extra": 4880642
+  },
+  {
+    "index": 422,
+    "record_offset": 10128,
+    "patch_offset": 6586632,
+    "name": "GetTextExtentPoint32W",
+    "extra": 4880642
+  },
+  {
+    "index": 423,
+    "record_offset": 10152,
+    "patch_offset": 6586640,
+    "name": "DeleteObject",
+    "extra": 4880642
+  },
+  {
+    "index": 424,
+    "record_offset": 10176,
+    "patch_offset": 6586648,
+    "name": "GetTextMetricsW",
+    "extra": 4880642
+  },
+  {
+    "index": 425,
+    "record_offset": 10200,
+    "patch_offset": 6586656,
+    "name": "CreateFontIndirectW",
+    "extra": 4880642
+  },
+  {
+    "index": 426,
+    "record_offset": 10224,
+    "patch_offset": 6586664,
+    "name": "SetTextColor",
+    "extra": 4880642
+  },
+  {
+    "index": 427,
+    "record_offset": 10248,
+    "patch_offset": 6586672,
+    "name": "BitBlt",
+    "extra": 4880642
+  },
+  {
+    "index": 428,
+    "record_offset": 10272,
+    "patch_offset": 6586680,
+    "name": "CreateCompatibleDC",
+    "extra": 4880642
+  },
+  {
+    "index": 429,
+    "record_offset": 10296,
+    "patch_offset": 6586688,
+    "name": "GetObjectW",
+    "extra": 4880642
+  },
+  {
+    "index": 430,
+    "record_offset": 10320,
+    "patch_offset": 6586696,
+    "name": "SetBkMode",
+    "extra": 4880642
+  },
+  {
+    "index": 431,
+    "record_offset": 10344,
+    "patch_offset": 6586704,
+    "name": "GetTextExtentPointW",
+    "extra": 4880642
+  },
+  {
+    "index": 432,
+    "record_offset": 10368,
+    "patch_offset": 6586712,
+    "name": "CreateCompatibleBitmap",
+    "extra": 4880642
+  },
+  {
+    "index": 433,
+    "record_offset": 10392,
+    "patch_offset": 6586720,
+    "name": "StretchDIBits",
+    "extra": 4880642
+  },
+  {
+    "index": 434,
+    "record_offset": 10416,
+    "patch_offset": 6586728,
+    "name": "CreateDIBitmap",
+    "extra": 4880642
+  },
+  {
+    "index": 435,
+    "record_offset": 10440,
+    "patch_offset": 6586736,
+    "name": "CreateDIBPatternBrushPt",
+    "extra": 4880642
+  },
+  {
+    "index": 436,
+    "record_offset": 10464,
+    "patch_offset": 6586744,
+    "name": "CreateHatchBrush",
+    "extra": 4880642
+  },
+  {
+    "index": 437,
+    "record_offset": 10488,
+    "patch_offset": 6586752,
+    "name": "CreateSolidBrush",
+    "extra": 4880642
+  },
+  {
+    "index": 438,
+    "record_offset": 10512,
+    "patch_offset": 6586760,
+    "name": "CreateBitmap",
+    "extra": 4880642
+  },
+  {
+    "index": 439,
+    "record_offset": 10536,
+    "patch_offset": 6586768,
+    "name": "SetBrushOrgEx",
+    "extra": 4880642
+  },
+  {
+    "index": 440,
+    "record_offset": 10560,
+    "patch_offset": 6586776,
+    "name": "UnrealizeObject",
+    "extra": 4880642
+  },
+  {
+    "index": 441,
+    "record_offset": 10584,
+    "patch_offset": 6586784,
+    "name": "SelectClipRgn",
+    "extra": 4880642
+  },
+  {
+    "index": 442,
+    "record_offset": 10608,
+    "patch_offset": 6586792,
+    "name": "GetClipRgn",
+    "extra": 4880642
+  },
+  {
+    "index": 443,
+    "record_offset": 10632,
+    "patch_offset": 6586800,
+    "name": "CreateRectRgn",
+    "extra": 4880642
+  },
+  {
+    "index": 444,
+    "record_offset": 10656,
+    "patch_offset": 6586808,
+    "name": "CreatePolygonRgn",
+    "extra": 4880642
+  },
+  {
+    "index": 445,
+    "record_offset": 10680,
+    "patch_offset": 6586816,
+    "name": "GetDIBits",
+    "extra": 4880642
+  },
+  {
+    "index": 446,
+    "record_offset": 10704,
+    "patch_offset": 6586824,
+    "name": "SetDIBits",
+    "extra": 4880642
+  },
+  {
+    "index": 447,
+    "record_offset": 10728,
+    "patch_offset": 6586832,
+    "name": "CreateDIBSection",
+    "extra": 4880642
+  },
+  {
+    "index": 448,
+    "record_offset": 10752,
+    "patch_offset": 6586840,
+    "name": "RestoreDC",
+    "extra": 4880642
+  },
+  {
+    "index": 449,
+    "record_offset": 10776,
+    "patch_offset": 6586848,
+    "name": "SaveDC",
+    "extra": 4880642
+  },
+  {
+    "index": 450,
+    "record_offset": 10800,
+    "patch_offset": 6586856,
+    "name": "GetBkColor",
+    "extra": 4880642
+  },
+  {
+    "index": 451,
+    "record_offset": 10824,
+    "patch_offset": 6586864,
+    "name": "CreateRectRgnIndirect",
+    "extra": 4880642
+  },
+  {
+    "index": 452,
+    "record_offset": 10848,
+    "patch_offset": 6586872,
+    "name": "ExtCreatePen",
+    "extra": 4880642
+  },
+  {
+    "index": 453,
+    "record_offset": 10872,
+    "patch_offset": 6586880,
+    "name": "BeginPath",
+    "extra": 4880642
+  },
+  {
+    "index": 454,
+    "record_offset": 10896,
+    "patch_offset": 6586888,
+    "name": "EndPath",
+    "extra": 4880642
+  },
+  {
+    "index": 455,
+    "record_offset": 10920,
+    "patch_offset": 6586896,
+    "name": "StrokePath",
+    "extra": 4880642
+  },
+  {
+    "index": 456,
+    "record_offset": 10944,
+    "patch_offset": 6586904,
+    "name": "TextOutA",
+    "extra": 4880642
+  },
+  {
+    "index": 457,
+    "record_offset": 10968,
+    "patch_offset": 6586912,
+    "name": "PatBlt",
+    "extra": 4880642
+  },
+  {
+    "index": 458,
+    "record_offset": 10992,
+    "patch_offset": 6586920,
+    "name": "GetTextExtentPointA",
+    "extra": 4880642
+  },
+  {
+    "index": 459,
+    "record_offset": 11016,
+    "patch_offset": 6586928,
+    "name": "GetClipBox",
+    "extra": 4880642
+  },
+  {
+    "index": 460,
+    "record_offset": 11040,
+    "patch_offset": 6586936,
+    "name": "SelectObject",
+    "extra": 4880642
+  },
+  {
+    "index": 461,
+    "record_offset": 11064,
+    "patch_offset": 6586944,
+    "name": "GetStockObject",
+    "extra": 4880642
+  },
+  {
+    "index": 462,
+    "record_offset": 11088,
+    "patch_offset": 6586952,
+    "name": "GetTextAlign",
+    "extra": 4880642
+  },
+  {
+    "index": 463,
+    "record_offset": 11112,
+    "patch_offset": 6586960,
+    "name": "SetRectRgn",
+    "extra": 4880642
+  },
+  {
+    "index": 464,
+    "record_offset": 11136,
+    "patch_offset": 6586968,
+    "name": "SelectPalette",
+    "extra": 4880642
+  },
+  {
+    "index": 465,
+    "record_offset": 11160,
+    "patch_offset": 6586976,
+    "name": "RealizePalette",
+    "extra": 4880642
+  },
+  {
+    "index": 466,
+    "record_offset": 11184,
+    "patch_offset": 6586984,
+    "name": "MaskBlt",
+    "extra": 4880642
+  },
+  {
+    "index": 467,
+    "record_offset": 11208,
+    "patch_offset": 6586992,
+    "name": "AngleArc",
+    "extra": 4880642
+  },
+  {
+    "index": 468,
+    "record_offset": 11232,
+    "patch_offset": 6587000,
+    "name": "SetROP2",
+    "extra": 4880642
+  },
+  {
+    "index": 469,
+    "record_offset": 11256,
+    "patch_offset": 6587008,
+    "name": "PolyBezierTo",
+    "extra": 4880642
+  },
+  {
+    "index": 470,
+    "record_offset": 11280,
+    "patch_offset": 6587016,
+    "name": "GdiFlush",
+    "extra": 4880642
+  },
+  {
+    "index": 471,
+    "record_offset": 11304,
+    "patch_offset": 6587024,
+    "name": "ExtFloodFill",
+    "extra": 4880642
+  },
+  {
+    "index": 472,
+    "record_offset": 11328,
+    "patch_offset": 6587032,
+    "name": "GetLayout",
+    "extra": 4880642
+  },
+  {
+    "index": 473,
+    "record_offset": 11352,
+    "patch_offset": 6587040,
+    "name": "SetLayout",
+    "extra": 4880642
+  },
+  {
+    "index": 474,
+    "record_offset": 11376,
+    "patch_offset": 6587048,
+    "name": "TextOutW",
+    "extra": 4880642
+  },
+  {
+    "index": 475,
+    "record_offset": 11400,
+    "patch_offset": 6587056,
+    "name": "CreatePalette",
+    "extra": 4880642
+  },
+  {
+    "index": 476,
+    "record_offset": 11424,
+    "patch_offset": 6587064,
+    "name": "GetTextColor",
+    "extra": 4880642
+  },
+  {
+    "index": 477,
+    "record_offset": 11448,
+    "patch_offset": 6587072,
+    "name": "GetBkMode",
+    "extra": 4880642
+  },
+  {
+    "index": 478,
+    "record_offset": 11472,
+    "patch_offset": 6587080,
+    "name": "GetPolyFillMode",
+    "extra": 4880642
+  },
+  {
+    "index": 479,
+    "record_offset": 11496,
+    "patch_offset": 6587088,
+    "name": "SetPolyFillMode",
+    "extra": 4880642
+  },
+  {
+    "index": 480,
+    "record_offset": 11520,
+    "patch_offset": 6587096,
+    "name": "Polyline",
+    "extra": 4880642
+  },
+  {
+    "index": 481,
+    "record_offset": 11544,
+    "patch_offset": 6587104,
+    "name": "SetPixel",
+    "extra": 4880642
+  },
+  {
+    "index": 482,
+    "record_offset": 11568,
+    "patch_offset": 6587112,
+    "name": "IntersectClipRect",
+    "extra": 4880642
+  },
+  {
+    "index": 483,
+    "record_offset": 11592,
+    "patch_offset": 6587120,
+    "name": "SetStretchBltMode",
+    "extra": 4880642
+  },
+  {
+    "index": 484,
+    "record_offset": 11616,
+    "patch_offset": 6587128,
+    "name": "StretchBlt",
+    "extra": 4880642
+  },
+  {
+    "index": 485,
+    "record_offset": 11640,
+    "patch_offset": 6587136,
+    "name": "SetDCPenColor",
+    "extra": 4880642
+  },
+  {
+    "index": 486,
+    "record_offset": 11664,
+    "patch_offset": 6587144,
+    "name": "Polygon",
+    "extra": 4880642
+  },
+  {
+    "index": 487,
+    "record_offset": 11688,
+    "patch_offset": 6587152,
+    "name": "GetPixel",
+    "extra": 4880642
+  },
+  {
+    "index": 488,
+    "record_offset": 11712,
+    "patch_offset": 6587160,
+    "name": "CreateBrushIndirect",
+    "extra": 4880642
+  },
+  {
+    "index": 489,
+    "record_offset": 11736,
+    "patch_offset": 6587168,
+    "name": "SetBitmapDimensionEx",
+    "extra": 4880642
+  },
+  {
+    "index": 490,
+    "record_offset": 11760,
+    "patch_offset": 6587176,
+    "name": "Ellipse",
+    "extra": 4880642
+  },
+  {
+    "index": 491,
+    "record_offset": 11784,
+    "patch_offset": 6587184,
+    "name": "CreateEllipticRgn",
+    "extra": 4880642
+  },
+  {
+    "index": 492,
+    "record_offset": 11808,
+    "patch_offset": 6587192,
+    "name": "GetBitmapDimensionEx",
+    "extra": 4880642
+  },
+  {
+    "index": 493,
+    "record_offset": 11832,
+    "patch_offset": 6587200,
+    "name": "CombineRgn",
+    "extra": 4880642
+  },
+  {
+    "index": 494,
+    "record_offset": 11856,
+    "patch_offset": 6587208,
+    "name": "GetDCBrushColor",
+    "extra": 4880642
+  },
+  {
+    "index": 495,
+    "record_offset": 11880,
+    "patch_offset": 6587216,
+    "name": "CreatePatternBrush",
+    "extra": 4880642
+  },
+  {
+    "index": 496,
+    "record_offset": 11904,
+    "patch_offset": 6587224,
+    "name": "RectVisible",
+    "extra": 4880642
+  },
+  {
+    "index": 497,
+    "record_offset": 11928,
+    "patch_offset": 6587232,
+    "name": "CreateFontW",
+    "extra": 4880642
+  },
+  {
+    "index": 498,
+    "record_offset": 11952,
+    "patch_offset": 6587240,
+    "name": "SetDCBrushColor",
+    "extra": 4880642
+  },
+  {
+    "index": 499,
+    "record_offset": 11976,
+    "patch_offset": 6587248,
+    "name": "CreateBitmapIndirect",
+    "extra": 4880642
+  },
+  {
+    "index": 500,
+    "record_offset": 12000,
+    "patch_offset": 6587256,
+    "name": "GetTextCharset",
+    "extra": 4880642
+  },
+  {
+    "index": 501,
+    "record_offset": 12024,
+    "patch_offset": 6587264,
+    "name": "PtVisible",
+    "extra": 4880642
+  },
+  {
+    "index": 502,
+    "record_offset": 12048,
+    "patch_offset": 6587272,
+    "name": "GetTextFaceW",
+    "extra": 4880642
+  },
+  {
+    "index": 503,
+    "record_offset": 12072,
+    "patch_offset": 6587280,
+    "name": "SetTextAlign",
+    "extra": 4880642
+  },
+  {
+    "index": 504,
+    "record_offset": 12096,
+    "patch_offset": 6587288,
+    "name": "Rectangle",
+    "extra": 4880642
+  },
+  {
+    "index": 505,
+    "record_offset": 12120,
+    "patch_offset": 6587296,
+    "name": "CreatePen",
+    "extra": 4880642
+  },
+  {
+    "index": 506,
+    "record_offset": 12144,
+    "patch_offset": 6587304,
+    "name": "GetNearestColor",
+    "extra": 4880642
+  },
+  {
+    "index": 507,
+    "record_offset": 12168,
+    "patch_offset": 6587312,
+    "name": "LineTo",
+    "extra": 4880642
+  },
+  {
+    "index": 508,
+    "record_offset": 12192,
+    "patch_offset": 6589200,
+    "name": "sinh",
+    "extra": 4881831
+  },
+  {
+    "index": 509,
+    "record_offset": 12216,
+    "patch_offset": 6589208,
+    "name": "_lock",
+    "extra": 4881831
+  },
+  {
+    "index": 510,
+    "record_offset": 12240,
+    "patch_offset": 6589216,
+    "name": "__dllonexit",
+    "extra": 4881831
+  },
+  {
+    "index": 511,
+    "record_offset": 12264,
+    "patch_offset": 6589224,
+    "name": "_unlock",
+    "extra": 4881831
+  },
+  {
+    "index": 512,
+    "record_offset": 12288,
+    "patch_offset": 6589232,
+    "name": "__clean_type_info_names_internal",
+    "extra": 4881831
+  },
+  {
+    "index": 513,
+    "record_offset": 12312,
+    "patch_offset": 6589240,
+    "name": "__crt_debugger_hook",
+    "extra": 4881831
+  },
+  {
+    "index": 514,
+    "record_offset": 12336,
+    "patch_offset": 6589248,
+    "name": "?_type_info_dtor_internal_method@type_info@@QEAAXXZ",
+    "extra": 4881831
+  },
+  {
+    "index": 515,
+    "record_offset": 12360,
+    "patch_offset": 6589256,
+    "name": "?terminate@@YAXXZ",
+    "extra": 4881831
+  },
+  {
+    "index": 516,
+    "record_offset": 12384,
+    "patch_offset": 6589264,
+    "name": "strcat",
+    "extra": 4881831
+  },
+  {
+    "index": 517,
+    "record_offset": 12408,
+    "patch_offset": 6589272,
+    "name": "strcpy",
+    "extra": 4881831
+  },
+  {
+    "index": 518,
+    "record_offset": 12432,
+    "patch_offset": 6589280,
+    "name": "strcpy_s",
+    "extra": 4881831
+  },
+  {
+    "index": 519,
+    "record_offset": 12456,
+    "patch_offset": 6589288,
+    "name": "strncmp",
+    "extra": 4881831
+  },
+  {
+    "index": 520,
+    "record_offset": 12480,
+    "patch_offset": 6589296,
+    "name": "_time64",
+    "extra": 4881831
+  },
+  {
+    "index": 521,
+    "record_offset": 12504,
+    "patch_offset": 6589304,
+    "name": "expf",
+    "extra": 4881831
+  },
+  {
+    "index": 522,
+    "record_offset": 12528,
+    "patch_offset": 6589312,
+    "name": "tanf",
+    "extra": 4881831
+  },
+  {
+    "index": 523,
+    "record_offset": 12552,
+    "patch_offset": 6589320,
+    "name": "_aligned_free",
+    "extra": 4881831
+  },
+  {
+    "index": 524,
+    "record_offset": 12576,
+    "patch_offset": 6589328,
+    "name": "_aligned_malloc",
+    "extra": 4881831
+  },
+  {
+    "index": 525,
+    "record_offset": 12600,
+    "patch_offset": 6589336,
+    "name": "tanh",
+    "extra": 4881831
+  },
+  {
+    "index": 526,
+    "record_offset": 12624,
+    "patch_offset": 6589344,
+    "name": "logf",
+    "extra": 4881831
+  },
+  {
+    "index": 527,
+    "record_offset": 12648,
+    "patch_offset": 6589352,
+    "name": "__RTDynamicCast",
+    "extra": 4881831
+  },
+  {
+    "index": 528,
+    "record_offset": 12672,
+    "patch_offset": 6589360,
+    "name": "srand",
+    "extra": 4881831
+  },
+  {
+    "index": 529,
+    "record_offset": 12696,
+    "patch_offset": 6589368,
+    "name": "_snwprintf_s",
+    "extra": 4881831
+  },
+  {
+    "index": 530,
+    "record_offset": 12720,
+    "patch_offset": 6589376,
+    "name": "wcsrchr",
+    "extra": 4881831
+  },
+  {
+    "index": 531,
+    "record_offset": 12744,
+    "patch_offset": 6589384,
+    "name": "getenv_s",
+    "extra": 4881831
+  },
+  {
+    "index": 532,
+    "record_offset": 12768,
+    "patch_offset": 6589392,
+    "name": "sscanf_s",
+    "extra": 4881831
+  },
+  {
+    "index": 533,
+    "record_offset": 12792,
+    "patch_offset": 6589400,
+    "name": "strtod",
+    "extra": 4881831
+  },
+  {
+    "index": 534,
+    "record_offset": 12816,
+    "patch_offset": 6589408,
+    "name": "malloc",
+    "extra": 4881831
+  },
+  {
+    "index": 535,
+    "record_offset": 12840,
+    "patch_offset": 6589416,
+    "name": "towlower",
+    "extra": 4881831
+  },
+  {
+    "index": 536,
+    "record_offset": 12864,
+    "patch_offset": 6589424,
+    "name": "asin",
+    "extra": 4881831
+  },
+  {
+    "index": 537,
+    "record_offset": 12888,
+    "patch_offset": 6589432,
+    "name": "swscanf_s",
+    "extra": 4881831
+  },
+  {
+    "index": 538,
+    "record_offset": 12912,
+    "patch_offset": 6589440,
+    "name": "atan2",
+    "extra": 4881831
+  },
+  {
+    "index": 539,
+    "record_offset": 12936,
+    "patch_offset": 6589448,
+    "name": "memmove_s",
+    "extra": 4881831
+  },
+  {
+    "index": 540,
+    "record_offset": 12960,
+    "patch_offset": 6589456,
+    "name": "floor",
+    "extra": 4881831
+  },
+  {
+    "index": 541,
+    "record_offset": 12984,
+    "patch_offset": 6589464,
+    "name": "ceil",
+    "extra": 4881831
+  },
+  {
+    "index": 542,
+    "record_offset": 13008,
+    "patch_offset": 6589472,
+    "name": "log10f",
+    "extra": 4881831
+  },
+  {
+    "index": 543,
+    "record_offset": 13032,
+    "patch_offset": 6589480,
+    "name": "log10",
+    "extra": 4881831
+  },
+  {
+    "index": 544,
+    "record_offset": 13056,
+    "patch_offset": 6589488,
+    "name": "_finite",
+    "extra": 4881831
+  },
+  {
+    "index": 545,
+    "record_offset": 13080,
+    "patch_offset": 6589496,
+    "name": "__CppXcptFilter",
+    "extra": 4881831
+  },
+  {
+    "index": 546,
+    "record_offset": 13104,
+    "patch_offset": 6589504,
+    "name": "__C_specific_handler",
+    "extra": 4881831
+  },
+  {
+    "index": 547,
+    "record_offset": 13128,
+    "patch_offset": 6589512,
+    "name": "_amsg_exit",
+    "extra": 4881831
+  },
+  {
+    "index": 548,
+    "record_offset": 13152,
+    "patch_offset": 6589520,
+    "name": "_decode_pointer",
+    "extra": 4881831
+  },
+  {
+    "index": 549,
+    "record_offset": 13176,
+    "patch_offset": 6589528,
+    "name": "rand",
+    "extra": 4881831
+  },
+  {
+    "index": 550,
+    "record_offset": 13200,
+    "patch_offset": 6589536,
+    "name": "_itow_s",
+    "extra": 4881831
+  },
+  {
+    "index": 551,
+    "record_offset": 13224,
+    "patch_offset": 6589544,
+    "name": "iswxdigit",
+    "extra": 4881831
+  },
+  {
+    "index": 552,
+    "record_offset": 13248,
+    "patch_offset": 6589552,
+    "name": "wcstod",
+    "extra": 4881831
+  },
+  {
+    "index": 553,
+    "record_offset": 13272,
+    "patch_offset": 6589560,
+    "name": "_wtoi64",
+    "extra": 4881831
+  },
+  {
+    "index": 554,
+    "record_offset": 13296,
+    "patch_offset": 6589568,
+    "name": "fmodf",
+    "extra": 4881831
+  },
+  {
+    "index": 555,
+    "record_offset": 13320,
+    "patch_offset": 6589576,
+    "name": "floorf",
+    "extra": 4881831
+  },
+  {
+    "index": 556,
+    "record_offset": 13344,
+    "patch_offset": 6589584,
+    "name": "ceilf",
+    "extra": 4881831
+  },
+  {
+    "index": 557,
+    "record_offset": 13368,
+    "patch_offset": 6589592,
+    "name": "_vsnwprintf",
+    "extra": 4881831
+  },
+  {
+    "index": 558,
+    "record_offset": 13392,
+    "patch_offset": 6589600,
+    "name": "_msize",
+    "extra": 4881831
+  },
+  {
+    "index": 559,
+    "record_offset": 13416,
+    "patch_offset": 6589608,
+    "name": "ferror",
+    "extra": 4881831
+  },
+  {
+    "index": 560,
+    "record_offset": 13440,
+    "patch_offset": 6589616,
+    "name": "fseek",
+    "extra": 4881831
+  },
+  {
+    "index": 561,
+    "record_offset": 13464,
+    "patch_offset": 6589624,
+    "name": "fwrite",
+    "extra": 4881831
+  },
+  {
+    "index": 562,
+    "record_offset": 13488,
+    "patch_offset": 6589632,
+    "name": "__iob_func",
+    "extra": 4881831
+  },
+  {
+    "index": 563,
+    "record_offset": 13512,
+    "patch_offset": 6589640,
+    "name": "fprintf_s",
+    "extra": 4881831
+  },
+  {
+    "index": 564,
+    "record_offset": 13536,
+    "patch_offset": 6589648,
+    "name": "longjmp",
+    "extra": 4881831
+  },
+  {
+    "index": 565,
+    "record_offset": 13560,
+    "patch_offset": 6589656,
+    "name": "strncpy_s",
+    "extra": 4881831
+  },
+  {
+    "index": 566,
+    "record_offset": 13584,
+    "patch_offset": 6589664,
+    "name": "_gmtime64_s",
+    "extra": 4881831
+  },
+  {
+    "index": 567,
+    "record_offset": 13608,
+    "patch_offset": 6589672,
+    "name": "sprintf_s",
+    "extra": 4881831
+  },
+  {
+    "index": 568,
+    "record_offset": 13632,
+    "patch_offset": 6589680,
+    "name": "_snprintf_s",
+    "extra": 4881831
+  },
+  {
+    "index": 569,
+    "record_offset": 13656,
+    "patch_offset": 6589688,
+    "name": "abort",
+    "extra": 4881831
+  },
+  {
+    "index": 570,
+    "record_offset": 13680,
+    "patch_offset": 6589696,
+    "name": "sqrtf",
+    "extra": 4881831
+  },
+  {
+    "index": 571,
+    "record_offset": 13704,
+    "patch_offset": 6589704,
+    "name": "sinf",
+    "extra": 4881831
+  },
+  {
+    "index": 572,
+    "record_offset": 13728,
+    "patch_offset": 6589712,
+    "name": "cosf",
+    "extra": 4881831
+  },
+  {
+    "index": 573,
+    "record_offset": 13752,
+    "patch_offset": 6589720,
+    "name": "atan2f",
+    "extra": 4881831
+  },
+  {
+    "index": 574,
+    "record_offset": 13776,
+    "patch_offset": 6589728,
+    "name": "qsort_s",
+    "extra": 4881831
+  },
+  {
+    "index": 575,
+    "record_offset": 13800,
+    "patch_offset": 6589736,
+    "name": "realloc",
+    "extra": 4881831
+  },
+  {
+    "index": 576,
+    "record_offset": 13824,
+    "patch_offset": 6589744,
+    "name": "iswdigit",
+    "extra": 4881831
+  },
+  {
+    "index": 577,
+    "record_offset": 13848,
+    "patch_offset": 6589752,
+    "name": "_mbsstr",
+    "extra": 4881831
+  },
+  {
+    "index": 578,
+    "record_offset": 13872,
+    "patch_offset": 6589760,
+    "name": "memcpy_s",
+    "extra": 4881831
+  },
+  {
+    "index": 579,
+    "record_offset": 13896,
+    "patch_offset": 6589768,
+    "name": "memmove",
+    "extra": 4881831
+  },
+  {
+    "index": 580,
+    "record_offset": 13920,
+    "patch_offset": 6589776,
+    "name": "iswalpha",
+    "extra": 4881831
+  },
+  {
+    "index": 581,
+    "record_offset": 13944,
+    "patch_offset": 6589784,
+    "name": "wcstok",
+    "extra": 4881831
+  },
+  {
+    "index": 582,
+    "record_offset": 13968,
+    "patch_offset": 6589792,
+    "name": "acos",
+    "extra": 4881831
+  },
+  {
+    "index": 583,
+    "record_offset": 13992,
+    "patch_offset": 6589800,
+    "name": "tan",
+    "extra": 4881831
+  },
+  {
+    "index": 584,
+    "record_offset": 14016,
+    "patch_offset": 6589808,
+    "name": "cosh",
+    "extra": 4881831
+  },
+  {
+    "index": 585,
+    "record_offset": 14040,
+    "patch_offset": 6589816,
+    "name": "_onexit",
+    "extra": 4881831
+  },
+  {
+    "index": 586,
+    "record_offset": 14064,
+    "patch_offset": 6589824,
+    "name": "log",
+    "extra": 4881831
+  },
+  {
+    "index": 587,
+    "record_offset": 14088,
+    "patch_offset": 6589832,
+    "name": "exp",
+    "extra": 4881831
+  },
+  {
+    "index": 588,
+    "record_offset": 14112,
+    "patch_offset": 6589840,
+    "name": "_hypot",
+    "extra": 4881831
+  },
+  {
+    "index": 589,
+    "record_offset": 14136,
+    "patch_offset": 6589848,
+    "name": "cos",
+    "extra": 4881831
+  },
+  {
+    "index": 590,
+    "record_offset": 14160,
+    "patch_offset": 6589856,
+    "name": "sqrt",
+    "extra": 4881831
+  },
+  {
+    "index": 591,
+    "record_offset": 14184,
+    "patch_offset": 6589864,
+    "name": "iswprint",
+    "extra": 4881831
+  },
+  {
+    "index": 592,
+    "record_offset": 14208,
+    "patch_offset": 6589872,
+    "name": "_set_purecall_handler",
+    "extra": 4881831
+  },
+  {
+    "index": 593,
+    "record_offset": 14232,
+    "patch_offset": 6589880,
+    "name": "ftell",
+    "extra": 4881831
+  },
+  {
+    "index": 594,
+    "record_offset": 14256,
+    "patch_offset": 6589888,
+    "name": "_wremove",
+    "extra": 4881831
+  },
+  {
+    "index": 595,
+    "record_offset": 14280,
+    "patch_offset": 6589896,
+    "name": "_wrename",
+    "extra": 4881831
+  },
+  {
+    "index": 596,
+    "record_offset": 14304,
+    "patch_offset": 6589904,
+    "name": "swprintf_s",
+    "extra": 4881831
+  },
+  {
+    "index": 597,
+    "record_offset": 14328,
+    "patch_offset": 6589912,
+    "name": "fwprintf_s",
+    "extra": 4881831
+  },
+  {
+    "index": 598,
+    "record_offset": 14352,
+    "patch_offset": 6589920,
+    "name": "_swprintf",
+    "extra": 4881831
+  },
+  {
+    "index": 599,
+    "record_offset": 14376,
+    "patch_offset": 6589928,
+    "name": "_vsnwprintf_s",
+    "extra": 4881831
+  },
+  {
+    "index": 600,
+    "record_offset": 14400,
+    "patch_offset": 6589936,
+    "name": "fflush",
+    "extra": 4881831
+  },
+  {
+    "index": 601,
+    "record_offset": 14424,
+    "patch_offset": 6589944,
+    "name": "_wfsopen",
+    "extra": 4881831
+  },
+  {
+    "index": 602,
+    "record_offset": 14448,
+    "patch_offset": 6589952,
+    "name": "wcstok_s",
+    "extra": 4881831
+  },
+  {
+    "index": 603,
+    "record_offset": 14472,
+    "patch_offset": 6589960,
+    "name": "wcspbrk",
+    "extra": 4881831
+  },
+  {
+    "index": 604,
+    "record_offset": 14496,
+    "patch_offset": 6589968,
+    "name": "wcschr",
+    "extra": 4881831
+  },
+  {
+    "index": 605,
+    "record_offset": 14520,
+    "patch_offset": 6589976,
+    "name": "_wtoi",
+    "extra": 4881831
+  },
+  {
+    "index": 606,
+    "record_offset": 14544,
+    "patch_offset": 6589984,
+    "name": "_getmbcp",
+    "extra": 4881831
+  },
+  {
+    "index": 607,
+    "record_offset": 14568,
+    "patch_offset": 6589992,
+    "name": "_mbbtype",
+    "extra": 4881831
+  },
+  {
+    "index": 608,
+    "record_offset": 14592,
+    "patch_offset": 6590000,
+    "name": "_wsplitpath_s",
+    "extra": 4881831
+  },
+  {
+    "index": 609,
+    "record_offset": 14616,
+    "patch_offset": 6590008,
+    "name": "_wmakepath_s",
+    "extra": 4881831
+  },
+  {
+    "index": 610,
+    "record_offset": 14640,
+    "patch_offset": 6590016,
+    "name": "towupper",
+    "extra": 4881831
+  },
+  {
+    "index": 611,
+    "record_offset": 14664,
+    "patch_offset": 6590024,
+    "name": "iswspace",
+    "extra": 4881831
+  },
+  {
+    "index": 612,
+    "record_offset": 14688,
+    "patch_offset": 6590032,
+    "name": "isspace",
+    "extra": 4881831
+  },
+  {
+    "index": 613,
+    "record_offset": 14712,
+    "patch_offset": 6590040,
+    "name": "wcsstr",
+    "extra": 4881831
+  },
+  {
+    "index": 614,
+    "record_offset": 14736,
+    "patch_offset": 6590048,
+    "name": "wcsncat_s",
+    "extra": 4881831
+  },
+  {
+    "index": 615,
+    "record_offset": 14760,
+    "patch_offset": 6590056,
+    "name": "_isnan",
+    "extra": 4881831
+  },
+  {
+    "index": 616,
+    "record_offset": 14784,
+    "patch_offset": 6590064,
+    "name": "powf",
+    "extra": 4881831
+  },
+  {
+    "index": 617,
+    "record_offset": 14808,
+    "patch_offset": 6590072,
+    "name": "sin",
+    "extra": 4881831
+  },
+  {
+    "index": 618,
+    "record_offset": 14832,
+    "patch_offset": 6590080,
+    "name": "_fpreset",
+    "extra": 4881831
+  },
+  {
+    "index": 619,
+    "record_offset": 14856,
+    "patch_offset": 6590088,
+    "name": "calloc",
+    "extra": 4881831
+  },
+  {
+    "index": 620,
+    "record_offset": 14880,
+    "patch_offset": 6590096,
+    "name": "_mbsncat_s",
+    "extra": 4881831
+  },
+  {
+    "index": 621,
+    "record_offset": 14904,
+    "patch_offset": 6590104,
+    "name": "memcmp",
+    "extra": 4881831
+  },
+  {
+    "index": 622,
+    "record_offset": 14928,
+    "patch_offset": 6590112,
+    "name": "memchr",
+    "extra": 4881831
+  },
+  {
+    "index": 623,
+    "record_offset": 14952,
+    "patch_offset": 6590120,
+    "name": "_wfopen_s",
+    "extra": 4881831
+  },
+  {
+    "index": 624,
+    "record_offset": 14976,
+    "patch_offset": 6590128,
+    "name": "fread",
+    "extra": 4881831
+  },
+  {
+    "index": 625,
+    "record_offset": 15000,
+    "patch_offset": 6590136,
+    "name": "fclose",
+    "extra": 4881831
+  },
+  {
+    "index": 626,
+    "record_offset": 15024,
+    "patch_offset": 6590144,
+    "name": "_setjmp",
+    "extra": 4881831
+  },
+  {
+    "index": 627,
+    "record_offset": 15048,
+    "patch_offset": 6590152,
+    "name": "pow",
+    "extra": 4881831
+  },
+  {
+    "index": 628,
+    "record_offset": 15072,
+    "patch_offset": 6590160,
+    "name": "memcpy",
+    "extra": 4881831
+  },
+  {
+    "index": 629,
+    "record_offset": 15096,
+    "patch_offset": 6590168,
+    "name": "wcsncpy_s",
+    "extra": 4881831
+  },
+  {
+    "index": 630,
+    "record_offset": 15120,
+    "patch_offset": 6590176,
+    "name": "_wtol",
+    "extra": 4881831
+  },
+  {
+    "index": 631,
+    "record_offset": 15144,
+    "patch_offset": 6590184,
+    "name": "memset",
+    "extra": 4881831
+  },
+  {
+    "index": 632,
+    "record_offset": 15168,
+    "patch_offset": 6590192,
+    "name": "??0exception@std@@QEAA@AEBQEBD@Z",
+    "extra": 4881831
+  },
+  {
+    "index": 633,
+    "record_offset": 15192,
+    "patch_offset": 6590200,
+    "name": "?what@exception@std@@UEBAPEBDXZ",
+    "extra": 4881831
+  },
+  {
+    "index": 634,
+    "record_offset": 15216,
+    "patch_offset": 6590208,
+    "name": "??1exception@std@@UEAA@XZ",
+    "extra": 4881831
+  },
+  {
+    "index": 635,
+    "record_offset": 15240,
+    "patch_offset": 6590216,
+    "name": "__CxxFrameHandler3",
+    "extra": 4881831
+  },
+  {
+    "index": 636,
+    "record_offset": 15264,
+    "patch_offset": 6590224,
+    "name": "??0exception@std@@QEAA@XZ",
+    "extra": 4881831
+  },
+  {
+    "index": 637,
+    "record_offset": 15288,
+    "patch_offset": 6590232,
+    "name": "_purecall",
+    "extra": 4881831
+  },
+  {
+    "index": 638,
+    "record_offset": 15312,
+    "patch_offset": 6590240,
+    "name": "_invalid_parameter_noinfo",
+    "extra": 4881831
+  },
+  {
+    "index": 639,
+    "record_offset": 15336,
+    "patch_offset": 6590248,
+    "name": "_CxxThrowException",
+    "extra": 4881831
+  },
+  {
+    "index": 640,
+    "record_offset": 15360,
+    "patch_offset": 6590256,
+    "name": "??0exception@std@@QEAA@AEBV01@@Z",
+    "extra": 4881831
+  },
+  {
+    "index": 641,
+    "record_offset": 15384,
+    "patch_offset": 6590264,
+    "name": "_endthreadex",
+    "extra": 4881831
+  },
+  {
+    "index": 642,
+    "record_offset": 15408,
+    "patch_offset": 6590272,
+    "name": "_beginthreadex",
+    "extra": 4881831
+  },
+  {
+    "index": 643,
+    "record_offset": 15432,
+    "patch_offset": 6590280,
+    "name": "strerror_s",
+    "extra": 4881831
+  },
+  {
+    "index": 644,
+    "record_offset": 15456,
+    "patch_offset": 6590288,
+    "name": "_errno",
+    "extra": 4881831
+  },
+  {
+    "index": 645,
+    "record_offset": 15480,
+    "patch_offset": 6590296,
+    "name": "_encode_pointer",
+    "extra": 4881831
+  },
+  {
+    "index": 646,
+    "record_offset": 15504,
+    "patch_offset": 6590304,
+    "name": "_malloc_crt",
+    "extra": 4881831
+  },
+  {
+    "index": 647,
+    "record_offset": 15528,
+    "patch_offset": 6590312,
+    "name": "_initterm",
+    "extra": 4881831
+  },
+  {
+    "index": 648,
+    "record_offset": 15552,
+    "patch_offset": 6590320,
+    "name": "_initterm_e",
+    "extra": 4881831
+  },
+  {
+    "index": 649,
+    "record_offset": 15576,
+    "patch_offset": 6590328,
+    "name": "free",
+    "extra": 4881831
+  },
+  {
+    "index": 650,
+    "record_offset": 15600,
+    "patch_offset": 6590336,
+    "name": "_encoded_null",
+    "extra": 4881831
+  },
+  {
+    "index": 651,
+    "record_offset": 15624,
+    "patch_offset": 6592056,
+    "name": "GdipSetSmoothingMode",
+    "extra": 4882888
+  },
+  {
+    "index": 652,
+    "record_offset": 15648,
+    "patch_offset": 6592064,
+    "name": "GdipDrawLine",
+    "extra": 4882888
+  },
+  {
+    "index": 653,
+    "record_offset": 15672,
+    "patch_offset": 6592072,
+    "name": "GdipDrawArcI",
+    "extra": 4882888
+  },
+  {
+    "index": 654,
+    "record_offset": 15696,
+    "patch_offset": 6592080,
+    "name": "GdipFree",
+    "extra": 4882888
+  },
+  {
+    "index": 655,
+    "record_offset": 15720,
+    "patch_offset": 6592088,
+    "name": "GdipAlloc",
+    "extra": 4882888
+  },
+  {
+    "index": 656,
+    "record_offset": 15744,
+    "patch_offset": 6592096,
+    "name": "GdipDeleteBrush",
+    "extra": 4882888
+  },
+  {
+    "index": 657,
+    "record_offset": 15768,
+    "patch_offset": 6592104,
+    "name": "GdipCreatePath",
+    "extra": 4882888
+  },
+  {
+    "index": 658,
+    "record_offset": 15792,
+    "patch_offset": 6592112,
+    "name": "GdipDeletePath",
+    "extra": 4882888
+  },
+  {
+    "index": 659,
+    "record_offset": 15816,
+    "patch_offset": 6592120,
+    "name": "GdipDeleteRegion",
+    "extra": 4882888
+  },
+  {
+    "index": 660,
+    "record_offset": 15840,
+    "patch_offset": 6592128,
+    "name": "GdipGetRegionHRgn",
+    "extra": 4882888
+  },
+  {
+    "index": 661,
+    "record_offset": 15864,
+    "patch_offset": 6592136,
+    "name": "GdipDisposeImage",
+    "extra": 4882888
+  },
+  {
+    "index": 662,
+    "record_offset": 15888,
+    "patch_offset": 6592144,
+    "name": "GdipCreateBitmapFromGraphics",
+    "extra": 4882888
+  },
+  {
+    "index": 663,
+    "record_offset": 15912,
+    "patch_offset": 6592152,
+    "name": "GdipCreateSolidFill",
+    "extra": 4882888
+  },
+  {
+    "index": 664,
+    "record_offset": 15936,
+    "patch_offset": 6592160,
+    "name": "GdipCreateLineBrushFromRectI",
+    "extra": 4882888
+  },
+  {
+    "index": 665,
+    "record_offset": 15960,
+    "patch_offset": 6592168,
+    "name": "GdipCreateHatchBrush",
+    "extra": 4882888
+  },
+  {
+    "index": 666,
+    "record_offset": 15984,
+    "patch_offset": 6592176,
+    "name": "GdipResetPath",
+    "extra": 4882888
+  },
+  {
+    "index": 667,
+    "record_offset": 16008,
+    "patch_offset": 6592184,
+    "name": "GdipCreateFromHDC",
+    "extra": 4882888
+  },
+  {
+    "index": 668,
+    "record_offset": 16032,
+    "patch_offset": 6592192,
+    "name": "GdipAddPathLineI",
+    "extra": 4882888
+  },
+  {
+    "index": 669,
+    "record_offset": 16056,
+    "patch_offset": 6592200,
+    "name": "GdipAddPathArcI",
+    "extra": 4882888
+  },
+  {
+    "index": 670,
+    "record_offset": 16080,
+    "patch_offset": 6592208,
+    "name": "GdipGetImageGraphicsContext",
+    "extra": 4882888
+  },
+  {
+    "index": 671,
+    "record_offset": 16104,
+    "patch_offset": 6592216,
+    "name": "GdipGetDC",
+    "extra": 4882888
+  },
+  {
+    "index": 672,
+    "record_offset": 16128,
+    "patch_offset": 6592224,
+    "name": "GdipDrawLineI",
+    "extra": 4882888
+  },
+  {
+    "index": 673,
+    "record_offset": 16152,
+    "patch_offset": 6592232,
+    "name": "GdipDrawEllipseI",
+    "extra": 4882888
+  },
+  {
+    "index": 674,
+    "record_offset": 16176,
+    "patch_offset": 6592240,
+    "name": "GdipDrawPath",
+    "extra": 4882888
+  },
+  {
+    "index": 675,
+    "record_offset": 16200,
+    "patch_offset": 6592248,
+    "name": "GdipFillRectangleI",
+    "extra": 4882888
+  },
+  {
+    "index": 676,
+    "record_offset": 16224,
+    "patch_offset": 6592256,
+    "name": "GdipFillPolygonI",
+    "extra": 4882888
+  },
+  {
+    "index": 677,
+    "record_offset": 16248,
+    "patch_offset": 6592264,
+    "name": "GdipFillEllipseI",
+    "extra": 4882888
+  },
+  {
+    "index": 678,
+    "record_offset": 16272,
+    "patch_offset": 6592272,
+    "name": "GdipDrawImageI",
+    "extra": 4882888
+  },
+  {
+    "index": 679,
+    "record_offset": 16296,
+    "patch_offset": 6592280,
+    "name": "GdipSetClipHrgn",
+    "extra": 4882888
+  },
+  {
+    "index": 680,
+    "record_offset": 16320,
+    "patch_offset": 6592288,
+    "name": "GdipCreateRegionRectI",
+    "extra": 4882888
+  },
+  {
+    "index": 681,
+    "record_offset": 16344,
+    "patch_offset": 6592296,
+    "name": "GdipCloneBrush",
+    "extra": 4882888
+  },
+  {
+    "index": 682,
+    "record_offset": 16368,
+    "patch_offset": 6592304,
+    "name": "GdipCloneImage",
+    "extra": 4882888
+  },
+  {
+    "index": 683,
+    "record_offset": 16392,
+    "patch_offset": 6592312,
+    "name": "GdipSetPenColor",
+    "extra": 4882888
+  },
+  {
+    "index": 684,
+    "record_offset": 16416,
+    "patch_offset": 6592320,
+    "name": "GdipSetPenMode",
+    "extra": 4882888
+  },
+  {
+    "index": 685,
+    "record_offset": 16440,
+    "patch_offset": 6592328,
+    "name": "GdipDeleteGraphics",
+    "extra": 4882888
+  },
+  {
+    "index": 686,
+    "record_offset": 16464,
+    "patch_offset": 6592336,
+    "name": "GdipDeletePen",
+    "extra": 4882888
+  },
+  {
+    "index": 687,
+    "record_offset": 16488,
+    "patch_offset": 6592344,
+    "name": "GdipClosePathFigure",
+    "extra": 4882888
+  },
+  {
+    "index": 688,
+    "record_offset": 16512,
+    "patch_offset": 6592352,
+    "name": "GdipCreatePen1",
+    "extra": 4882888
+  },
+  {
+    "index": 689,
+    "record_offset": 16536,
+    "patch_offset": 6588736,
+    "name": "TransparentBlt",
+    "extra": 4883539
+  },
+  {
+    "index": 690,
+    "record_offset": 16560,
+    "patch_offset": 6588744,
+    "name": "AlphaBlend",
+    "extra": 4883539
+  },
+  {
+    "index": 691,
+    "record_offset": 16584,
+    "patch_offset": 6586520,
+    "name": "ErrorReport_EndTrapBypass",
+    "extra": 4883562
+  },
+  {
+    "index": 692,
+    "record_offset": 16608,
+    "patch_offset": 6586528,
+    "name": "ErrorReport_AddFile",
+    "extra": 4883562
+  },
+  {
+    "index": 693,
+    "record_offset": 16632,
+    "patch_offset": 6586536,
+    "name": "ErrorReport_RemoveFile",
+    "extra": 4883562
+  },
+  {
+    "index": 694,
+    "record_offset": 16656,
+    "patch_offset": 6586544,
+    "name": "ErrorReport_UnmanagedException",
+    "extra": 4883562
+  },
+  {
+    "index": 695,
+    "record_offset": 16680,
+    "patch_offset": 6586552,
+    "name": "ErrorReport_StartMonitoringProcess",
+    "extra": 4883562
+  },
+  {
+    "index": 696,
+    "record_offset": 16704,
+    "patch_offset": 6586560,
+    "name": "ErrorReport_StopMonitoringProcess",
+    "extra": 4883562
+  },
+  {
+    "index": 697,
+    "record_offset": 16728,
+    "patch_offset": 6586568,
+    "name": "ErrorReport_StartTrapBypass",
+    "extra": 4883562
+  },
+  {
+    "index": 698,
+    "record_offset": 16752,
+    "patch_offset": 6590456,
+    "name": "StrCmpLogicalW",
+    "extra": 4883636
+  },
+  {
+    "index": 699,
+    "record_offset": 16776,
+    "patch_offset": 6590464,
+    "name": "PathAppendW",
+    "extra": 4883636
+  },
+  {
+    "index": 700,
+    "record_offset": 16800,
+    "patch_offset": 6590472,
+    "name": "StrCpyNW",
+    "extra": 4883636
+  },
+  {
+    "index": 701,
+    "record_offset": 16824,
+    "patch_offset": 6590480,
+    "name": "StrStrIW",
+    "extra": 4883636
+  },
+  {
+    "index": 702,
+    "record_offset": 16848,
+    "patch_offset": 6590488,
+    "name": "PathCombineW",
+    "extra": 4883636
+  },
+  {
+    "index": 703,
+    "record_offset": 16872,
+    "patch_offset": 6590496,
+    "name": "SHCreateStreamOnFileW",
+    "extra": 4883636
+  },
+  {
+    "index": 704,
+    "record_offset": 16896,
+    "patch_offset": 6590352,
+    "name": "NetWkstaGetInfo",
+    "extra": 4883729
+  },
+  {
+    "index": 705,
+    "record_offset": 16920,
+    "patch_offset": 6590360,
+    "name": "NetShareEnum",
+    "extra": 4883729
+  },
+  {
+    "index": 706,
+    "record_offset": 16944,
+    "patch_offset": 6590368,
+    "name": "NetApiBufferFree",
+    "extra": 4883729
+  },
+  {
+    "index": 707,
+    "record_offset": 16968,
+    "patch_offset": 6592016,
+    "name": "_vcomp_fork",
+    "extra": 4883784
+  },
+  {
+    "index": 708,
+    "record_offset": 16992,
+    "patch_offset": 6592024,
+    "name": "_vcomp_for_static_simple_init",
+    "extra": 4883784
+  },
+  {
+    "index": 709,
+    "record_offset": 17016,
+    "patch_offset": 6592032,
+    "name": "_vcomp_for_static_end",
+    "extra": 4883784
+  },
+  {
+    "index": 710,
+    "record_offset": 17040,
+    "patch_offset": 6592040,
+    "name": "_vcomp_barrier",
+    "extra": 4883784
+  },
+  {
+    "index": 711,
+    "record_offset": 17064,
+    "patch_offset": 6592368,
+    "name": "CreateStreamOnHGlobal",
+    "extra": 4883885
+  },
+  {
+    "index": 712,
+    "record_offset": 17088,
+    "patch_offset": 6592376,
+    "name": "CoTaskMemAlloc",
+    "extra": 4883885
+  },
+  {
+    "index": 713,
+    "record_offset": 17112,
+    "patch_offset": 6592384,
+    "name": "CoTaskMemFree",
+    "extra": 4883885
+  },
+  {
+    "index": 714,
+    "record_offset": 17136,
+    "patch_offset": 6592392,
+    "name": "CoUninitialize",
+    "extra": 4883885
+  },
+  {
+    "index": 715,
+    "record_offset": 17160,
+    "patch_offset": 6592400,
+    "name": "CoInitialize",
+    "extra": 4883885
+  },
+  {
+    "index": 716,
+    "record_offset": 17184,
+    "patch_offset": 6592408,
+    "name": "CoCreateInstance",
+    "extra": 4883885
+  },
+  {
+    "index": 717,
+    "record_offset": 17208,
+    "patch_offset": 6592416,
+    "name": "OleUninitialize",
+    "extra": 4883885
+  },
+  {
+    "index": 718,
+    "record_offset": 17232,
+    "patch_offset": 6592424,
+    "name": "OleInitialize",
+    "extra": 4883885
+  },
+  {
+    "index": 719,
+    "record_offset": 17256,
+    "patch_offset": 6592432,
+    "name": "StringFromGUID2",
+    "extra": 4883885
+  },
+  {
+    "index": 720,
+    "record_offset": 17280,
+    "patch_offset": 6592440,
+    "name": "WriteClassStm",
+    "extra": 4883885
+  },
+  {
+    "index": 721,
+    "record_offset": 17304,
+    "patch_offset": 6592448,
+    "name": "ReadClassStm",
+    "extra": 4883885
+  },
+  {
+    "index": 722,
+    "record_offset": 17328,
+    "patch_offset": 6592456,
+    "name": "StringFromCLSID",
+    "extra": 4883885
+  },
+  {
+    "index": 723,
+    "record_offset": 17352,
+    "patch_offset": 6592464,
+    "name": "CLSIDFromString",
+    "extra": 4883885
+  },
+  {
+    "index": 724,
+    "record_offset": 17376,
+    "patch_offset": 6592472,
+    "name": "CoCreateGuid",
+    "extra": 4883885
+  },
+  {
+    "index": 725,
+    "record_offset": 17400,
+    "patch_offset": 6592480,
+    "name": "CoFreeUnusedLibraries",
+    "extra": 4883885
+  },
+  {
+    "index": 726,
+    "record_offset": 17424,
+    "patch_offset": 6592488,
+    "name": "CoRegisterInitializeSpy",
+    "extra": 4883885
+  },
+  {
+    "index": 727,
+    "record_offset": 17448,
+    "patch_offset": 6592496,
+    "name": "CoRevokeInitializeSpy",
+    "extra": 4883885
+  },
+  {
+    "index": 728,
+    "record_offset": 17472,
+    "patch_offset": 6592504,
+    "name": "CoInitializeEx",
+    "extra": 4883885
+  },
+  {
+    "index": 729,
+    "record_offset": 17496,
+    "patch_offset": 6592512,
+    "name": "CoFreeLibrary",
+    "extra": 4883885
+  },
+  {
+    "index": 730,
+    "record_offset": 17520,
+    "patch_offset": 6592520,
+    "name": "CoLoadLibrary",
+    "extra": 4883885
+  },
+  {
+    "index": 731,
+    "record_offset": 17544,
+    "patch_offset": 6592528,
+    "name": "CoGetMalloc",
+    "extra": 4883885
+  },
+  {
+    "index": 732,
+    "record_offset": 17568,
+    "patch_offset": 6592536,
+    "name": "CoWaitForMultipleHandles",
+    "extra": 4883885
+  },
+  {
+    "index": 733,
+    "record_offset": 17592,
+    "patch_offset": 6592544,
+    "name": "GetHGlobalFromStream",
+    "extra": 4883885
+  },
+  {
+    "index": 734,
+    "record_offset": 17616,
+    "patch_offset": 6590384,
+    "name": "ordinal_184",
+    "extra": 4884268
+  },
+  {
+    "index": 735,
+    "record_offset": 17640,
+    "patch_offset": 6590392,
+    "name": "ordinal_7",
+    "extra": 4884268
+  },
+  {
+    "index": 736,
+    "record_offset": 17664,
+    "patch_offset": 6590400,
+    "name": "ordinal_6",
+    "extra": 4884268
+  },
+  {
+    "index": 737,
+    "record_offset": 17688,
+    "patch_offset": 6590408,
+    "name": "ordinal_314",
+    "extra": 4884268
+  },
+  {
+    "index": 738,
+    "record_offset": 17712,
+    "patch_offset": 6590416,
+    "name": "ordinal_8",
+    "extra": 4884268
+  },
+  {
+    "index": 739,
+    "record_offset": 17736,
+    "patch_offset": 6590424,
+    "name": "ordinal_9",
+    "extra": 4884268
+  },
+  {
+    "index": 740,
+    "record_offset": 17760,
+    "patch_offset": 6590432,
+    "name": "ordinal_4",
+    "extra": 4884268
+  },
+  {
+    "index": 741,
+    "record_offset": 17784,
+    "patch_offset": 6590440,
+    "name": "ordinal_2",
+    "extra": 4884268
+  },
+  {
+    "index": 742,
+    "record_offset": 17808,
+    "patch_offset": 6586368,
+    "name": "RegQueryValueW",
+    "extra": 4884368
+  },
+  {
+    "index": 743,
+    "record_offset": 17832,
+    "patch_offset": 6586376,
+    "name": "RegQueryValueExA",
+    "extra": 4884368
+  },
+  {
+    "index": 744,
+    "record_offset": 17856,
+    "patch_offset": 6586384,
+    "name": "RegOpenKeyExW",
+    "extra": 4884368
+  },
+  {
+    "index": 745,
+    "record_offset": 17880,
+    "patch_offset": 6586392,
+    "name": "RegQueryValueExW",
+    "extra": 4884368
+  },
+  {
+    "index": 746,
+    "record_offset": 17904,
+    "patch_offset": 6586400,
+    "name": "RegSetValueExW",
+    "extra": 4884368
+  },
+  {
+    "index": 747,
+    "record_offset": 17928,
+    "patch_offset": 6586408,
+    "name": "RegDeleteValueW",
+    "extra": 4884368
+  },
+  {
+    "index": 748,
+    "record_offset": 17952,
+    "patch_offset": 6586416,
+    "name": "RegCreateKeyW",
+    "extra": 4884368
+  },
+  {
+    "index": 749,
+    "record_offset": 17976,
+    "patch_offset": 6586424,
+    "name": "RegCreateKeyExW",
+    "extra": 4884368
+  },
+  {
+    "index": 750,
+    "record_offset": 18000,
+    "patch_offset": 6586432,
+    "name": "OpenProcessToken",
+    "extra": 4884368
+  },
+  {
+    "index": 751,
+    "record_offset": 18024,
+    "patch_offset": 6586440,
+    "name": "RegOpenKeyW",
+    "extra": 4884368
+  },
+  {
+    "index": 752,
+    "record_offset": 18048,
+    "patch_offset": 6586448,
+    "name": "RegSetValueW",
+    "extra": 4884368
+  },
+  {
+    "index": 753,
+    "record_offset": 18072,
+    "patch_offset": 6586456,
+    "name": "RegQueryInfoKeyW",
+    "extra": 4884368
+  },
+  {
+    "index": 754,
+    "record_offset": 18096,
+    "patch_offset": 6586464,
+    "name": "RegEnumValueW",
+    "extra": 4884368
+  },
+  {
+    "index": 755,
+    "record_offset": 18120,
+    "patch_offset": 6586472,
+    "name": "RegDeleteKeyW",
+    "extra": 4884368
+  },
+  {
+    "index": 756,
+    "record_offset": 18144,
+    "patch_offset": 6586480,
+    "name": "RegEnumKeyW",
+    "extra": 4884368
+  },
+  {
+    "index": 757,
+    "record_offset": 18168,
+    "patch_offset": 6586488,
+    "name": "RegEnumKeyExW",
+    "extra": 4884368
+  },
+  {
+    "index": 758,
+    "record_offset": 18192,
+    "patch_offset": 6586496,
+    "name": "RegFlushKey",
+    "extra": 4884368
+  },
+  {
+    "index": 759,
+    "record_offset": 18216,
+    "patch_offset": 6586504,
+    "name": "RegCloseKey",
+    "extra": 4884368
+  },
+  {
+    "index": 760,
+    "record_offset": 18240,
+    "patch_offset": 9871912,
+    "name": "InternetFindNextFileW",
+    "extra": 4884649
+  },
+  {
+    "index": 761,
+    "record_offset": 18264,
+    "patch_offset": 9871920,
+    "name": "FtpFindFirstFileW",
+    "extra": 4884649
+  },
+  {
+    "index": 762,
+    "record_offset": 18288,
+    "patch_offset": 9871928,
+    "name": "FtpSetCurrentDirectoryW",
+    "extra": 4884649
+  },
+  {
+    "index": 763,
+    "record_offset": 18312,
+    "patch_offset": 9871936,
+    "name": "FtpRemoveDirectoryW",
+    "extra": 4884649
+  },
+  {
+    "index": 764,
+    "record_offset": 18336,
+    "patch_offset": 9871944,
+    "name": "HttpSendRequestExW",
+    "extra": 4884649
+  },
+  {
+    "index": 765,
+    "record_offset": 18360,
+    "patch_offset": 9871952,
+    "name": "HttpEndRequestW",
+    "extra": 4884649
+  },
+  {
+    "index": 766,
+    "record_offset": 18384,
+    "patch_offset": 9871960,
+    "name": "HttpOpenRequestW",
+    "extra": 4884649
+  },
+  {
+    "index": 767,
+    "record_offset": 18408,
+    "patch_offset": 9871968,
+    "name": "HttpAddRequestHeadersW",
+    "extra": 4884649
+  },
+  {
+    "index": 768,
+    "record_offset": 18432,
+    "patch_offset": 9871976,
+    "name": "HttpSendRequestW",
+    "extra": 4884649
+  },
+  {
+    "index": 769,
+    "record_offset": 18456,
+    "patch_offset": 9871984,
+    "name": "InternetCrackUrlW",
+    "extra": 4884649
+  },
+  {
+    "index": 770,
+    "record_offset": 18480,
+    "patch_offset": 9871992,
+    "name": "HttpQueryInfoW",
+    "extra": 4884649
+  },
+  {
+    "index": 771,
+    "record_offset": 18504,
+    "patch_offset": 9872000,
+    "name": "FtpCommandW",
+    "extra": 4884649
+  },
+  {
+    "index": 772,
+    "record_offset": 18528,
+    "patch_offset": 9872008,
+    "name": "FtpGetFileSize",
+    "extra": 4884649
+  },
+  {
+    "index": 773,
+    "record_offset": 18552,
+    "patch_offset": 9872016,
+    "name": "FtpDeleteFileW",
+    "extra": 4884649
+  },
+  {
+    "index": 774,
+    "record_offset": 18576,
+    "patch_offset": 9872024,
+    "name": "FtpOpenFileW",
+    "extra": 4884649
+  },
+  {
+    "index": 775,
+    "record_offset": 18600,
+    "patch_offset": 9872032,
+    "name": "InternetWriteFile",
+    "extra": 4884649
+  },
+  {
+    "index": 776,
+    "record_offset": 18624,
+    "patch_offset": 9872040,
+    "name": "InternetQueryDataAvailable",
+    "extra": 4884649
+  },
+  {
+    "index": 777,
+    "record_offset": 18648,
+    "patch_offset": 9872048,
+    "name": "InternetReadFile",
+    "extra": 4884649
+  },
+  {
+    "index": 778,
+    "record_offset": 18672,
+    "patch_offset": 9872056,
+    "name": "InternetConnectW",
+    "extra": 4884649
+  },
+  {
+    "index": 779,
+    "record_offset": 18696,
+    "patch_offset": 9872064,
+    "name": "InternetOpenW",
+    "extra": 4884649
+  },
+  {
+    "index": 780,
+    "record_offset": 18720,
+    "patch_offset": 9872072,
+    "name": "FtpCreateDirectoryW",
+    "extra": 4884649
+  },
+  {
+    "index": 781,
+    "record_offset": 18744,
+    "patch_offset": 9872080,
+    "name": "InternetCloseHandle",
+    "extra": 4884649
+  },
+  {
+    "index": 782,
+    "record_offset": 18768,
+    "patch_offset": 9871664,
+    "name": "WNetOpenEnumW",
+    "extra": 4885050
+  },
+  {
+    "index": 783,
+    "record_offset": 18792,
+    "patch_offset": 9871672,
+    "name": "WNetCloseEnum",
+    "extra": 4885050
+  },
+  {
+    "index": 784,
+    "record_offset": 18816,
+    "patch_offset": 9871680,
+    "name": "WNetEnumResourceW",
+    "extra": 4885050
+  },
+  {
+    "index": 785,
+    "record_offset": 18840,
+    "patch_offset": 9871880,
+    "name": "GetFileVersionInfoW",
+    "extra": 4885110
+  },
+  {
+    "index": 786,
+    "record_offset": 18864,
+    "patch_offset": 9871888,
+    "name": "GetFileVersionInfoSizeW",
+    "extra": 4885110
+  },
+  {
+    "index": 787,
+    "record_offset": 18888,
+    "patch_offset": 9871896,
+    "name": "VerQueryValueW",
+    "extra": 4885110
+  },
+  {
+    "index": 788,
+    "record_offset": 18912,
+    "patch_offset": 9871792,
+    "name": "ShellExecuteW",
+    "extra": 4885175
+  },
+  {
+    "index": 789,
+    "record_offset": 18936,
+    "patch_offset": 9871800,
+    "name": "SHFileOperationW",
+    "extra": 4885175
+  },
+  {
+    "index": 790,
+    "record_offset": 18960,
+    "patch_offset": 9871808,
+    "name": "SHFreeNameMappings",
+    "extra": 4885175
+  },
+  {
+    "index": 791,
+    "record_offset": 18984,
+    "patch_offset": 9871816,
+    "name": "SHGetSpecialFolderPathW",
+    "extra": 4885175
+  },
+  {
+    "index": 792,
+    "record_offset": 19008,
+    "patch_offset": 9871824,
+    "name": "SHGetMalloc",
+    "extra": 4885175
+  },
+  {
+    "index": 793,
+    "record_offset": 19032,
+    "patch_offset": 9871832,
+    "name": "SHGetSpecialFolderLocation",
+    "extra": 4885175
+  },
+  {
+    "index": 794,
+    "record_offset": 19056,
+    "patch_offset": 9871840,
+    "name": "SHBrowseForFolderW",
+    "extra": 4885175
+  },
+  {
+    "index": 795,
+    "record_offset": 19080,
+    "patch_offset": 9871848,
+    "name": "SHGetPathFromIDListW",
+    "extra": 4885175
+  },
+  {
+    "index": 796,
+    "record_offset": 19104,
+    "patch_offset": 9871856,
+    "name": "SHGetFileInfoW",
+    "extra": 4885175
+  },
+  {
+    "index": 797,
+    "record_offset": 19128,
+    "patch_offset": 9871864,
+    "name": "SHGetFolderPathW",
+    "extra": 4885175
+  },
+  {
+    "index": 798,
+    "record_offset": 19152,
+    "patch_offset": 9872096,
+    "name": "midiOutReset",
+    "extra": 4885371
+  },
+  {
+    "index": 799,
+    "record_offset": 19176,
+    "patch_offset": 9872104,
+    "name": "midiOutClose",
+    "extra": 4885371
+  },
+  {
+    "index": 800,
+    "record_offset": 19200,
+    "patch_offset": 9872112,
+    "name": "waveOutGetNumDevs",
+    "extra": 4885371
+  },
+  {
+    "index": 801,
+    "record_offset": 19224,
+    "patch_offset": 9872120,
+    "name": "waveInGetNumDevs",
+    "extra": 4885371
+  },
+  {
+    "index": 802,
+    "record_offset": 19248,
+    "patch_offset": 9872128,
+    "name": "midiOutGetNumDevs",
+    "extra": 4885371
+  },
+  {
+    "index": 803,
+    "record_offset": 19272,
+    "patch_offset": 9872136,
+    "name": "midiInGetNumDevs",
+    "extra": 4885371
+  },
+  {
+    "index": 804,
+    "record_offset": 19296,
+    "patch_offset": 9872144,
+    "name": "midiOutGetDevCapsW",
+    "extra": 4885371
+  },
+  {
+    "index": 805,
+    "record_offset": 19320,
+    "patch_offset": 9872152,
+    "name": "waveInGetDevCapsW",
+    "extra": 4885371
+  },
+  {
+    "index": 806,
+    "record_offset": 19344,
+    "patch_offset": 9872160,
+    "name": "waveOutGetDevCapsW",
+    "extra": 4885371
+  },
+  {
+    "index": 807,
+    "record_offset": 19368,
+    "patch_offset": 9872168,
+    "name": "waveOutClose",
+    "extra": 4885371
+  },
+  {
+    "index": 808,
+    "record_offset": 19392,
+    "patch_offset": 9872176,
+    "name": "waveInClose",
+    "extra": 4885371
+  },
+  {
+    "index": 809,
+    "record_offset": 19416,
+    "patch_offset": 9872184,
+    "name": "waveInReset",
+    "extra": 4885371
+  },
+  {
+    "index": 810,
+    "record_offset": 19440,
+    "patch_offset": 9872192,
+    "name": "waveInUnprepareHeader",
+    "extra": 4885371
+  },
+  {
+    "index": 811,
+    "record_offset": 19464,
+    "patch_offset": 9872200,
+    "name": "PlaySoundW",
+    "extra": 4885371
+  },
+  {
+    "index": 812,
+    "record_offset": 19488,
+    "patch_offset": 9872208,
+    "name": "waveOutOpen",
+    "extra": 4885371
+  },
+  {
+    "index": 813,
+    "record_offset": 19512,
+    "patch_offset": 9872216,
+    "name": "waveInPrepareHeader",
+    "extra": 4885371
+  },
+  {
+    "index": 814,
+    "record_offset": 19536,
+    "patch_offset": 9872224,
+    "name": "waveInOpen",
+    "extra": 4885371
+  },
+  {
+    "index": 815,
+    "record_offset": 19560,
+    "patch_offset": 9872232,
+    "name": "midiInClose",
+    "extra": 4885371
+  },
+  {
+    "index": 816,
+    "record_offset": 19584,
+    "patch_offset": 9872240,
+    "name": "midiInReset",
+    "extra": 4885371
+  },
+  {
+    "index": 817,
+    "record_offset": 19608,
+    "patch_offset": 9872248,
+    "name": "midiInUnprepareHeader",
+    "extra": 4885371
+  },
+  {
+    "index": 818,
+    "record_offset": 19632,
+    "patch_offset": 9872256,
+    "name": "midiInStart",
+    "extra": 4885371
+  },
+  {
+    "index": 819,
+    "record_offset": 19656,
+    "patch_offset": 9872264,
+    "name": "midiInStop",
+    "extra": 4885371
+  },
+  {
+    "index": 820,
+    "record_offset": 19680,
+    "patch_offset": 9872272,
+    "name": "midiInAddBuffer",
+    "extra": 4885371
+  },
+  {
+    "index": 821,
+    "record_offset": 19704,
+    "patch_offset": 9872280,
+    "name": "midiInGetDevCapsW",
+    "extra": 4885371
+  },
+  {
+    "index": 822,
+    "record_offset": 19728,
+    "patch_offset": 9872288,
+    "name": "midiInPrepareHeader",
+    "extra": 4885371
+  },
+  {
+    "index": 823,
+    "record_offset": 19752,
+    "patch_offset": 9872296,
+    "name": "midiInOpen",
+    "extra": 4885371
+  },
+  {
+    "index": 824,
+    "record_offset": 19776,
+    "patch_offset": 9872304,
+    "name": "midiStreamPosition",
+    "extra": 4885371
+  },
+  {
+    "index": 825,
+    "record_offset": 19800,
+    "patch_offset": 9872312,
+    "name": "midiStreamProperty",
+    "extra": 4885371
+  },
+  {
+    "index": 826,
+    "record_offset": 19824,
+    "patch_offset": 9872320,
+    "name": "midiStreamClose",
+    "extra": 4885371
+  },
+  {
+    "index": 827,
+    "record_offset": 19848,
+    "patch_offset": 9872328,
+    "name": "midiStreamRestart",
+    "extra": 4885371
+  },
+  {
+    "index": 828,
+    "record_offset": 19872,
+    "patch_offset": 9872336,
+    "name": "midiStreamStop",
+    "extra": 4885371
+  },
+  {
+    "index": 829,
+    "record_offset": 19896,
+    "patch_offset": 9872344,
+    "name": "midiStreamPause",
+    "extra": 4885371
+  },
+  {
+    "index": 830,
+    "record_offset": 19920,
+    "patch_offset": 9872352,
+    "name": "midiStreamOut",
+    "extra": 4885371
+  },
+  {
+    "index": 831,
+    "record_offset": 19944,
+    "patch_offset": 9872360,
+    "name": "midiStreamOpen",
+    "extra": 4885371
+  },
+  {
+    "index": 832,
+    "record_offset": 19968,
+    "patch_offset": 9872368,
+    "name": "waveOutReset",
+    "extra": 4885371
+  },
+  {
+    "index": 833,
+    "record_offset": 19992,
+    "patch_offset": 9872376,
+    "name": "waveOutGetPosition",
+    "extra": 4885371
+  },
+  {
+    "index": 834,
+    "record_offset": 20016,
+    "patch_offset": 9872384,
+    "name": "waveOutWrite",
+    "extra": 4885371
+  },
+  {
+    "index": 835,
+    "record_offset": 20040,
+    "patch_offset": 9872392,
+    "name": "waveOutPause",
+    "extra": 4885371
+  },
+  {
+    "index": 836,
+    "record_offset": 20064,
+    "patch_offset": 9872400,
+    "name": "waveOutUnprepareHeader",
+    "extra": 4885371
+  },
+  {
+    "index": 837,
+    "record_offset": 20088,
+    "patch_offset": 9872408,
+    "name": "waveOutPrepareHeader",
+    "extra": 4885371
+  },
+  {
+    "index": 838,
+    "record_offset": 20112,
+    "patch_offset": 9872416,
+    "name": "waveOutRestart",
+    "extra": 4885371
+  },
+  {
+    "index": 839,
+    "record_offset": 20136,
+    "patch_offset": 9872424,
+    "name": "waveInGetPosition",
+    "extra": 4885371
+  },
+  {
+    "index": 840,
+    "record_offset": 20160,
+    "patch_offset": 9872432,
+    "name": "waveInStart",
+    "extra": 4885371
+  },
+  {
+    "index": 841,
+    "record_offset": 20184,
+    "patch_offset": 9872440,
+    "name": "waveInStop",
+    "extra": 4885371
+  },
+  {
+    "index": 842,
+    "record_offset": 20208,
+    "patch_offset": 9872448,
+    "name": "waveInAddBuffer",
+    "extra": 4885371
+  },
+  {
+    "index": 843,
+    "record_offset": 20232,
+    "patch_offset": 9872456,
+    "name": "midiOutLongMsg",
+    "extra": 4885371
+  },
+  {
+    "index": 844,
+    "record_offset": 20256,
+    "patch_offset": 9872464,
+    "name": "midiOutOpen",
+    "extra": 4885371
+  },
+  {
+    "index": 845,
+    "record_offset": 20280,
+    "patch_offset": 9872472,
+    "name": "midiOutPrepareHeader",
+    "extra": 4885371
+  },
+  {
+    "index": 846,
+    "record_offset": 20304,
+    "patch_offset": 9872480,
+    "name": "timeKillEvent",
+    "extra": 4885371
+  },
+  {
+    "index": 847,
+    "record_offset": 20328,
+    "patch_offset": 9872488,
+    "name": "timeSetEvent",
+    "extra": 4885371
+  },
+  {
+    "index": 848,
+    "record_offset": 20352,
+    "patch_offset": 9872496,
+    "name": "midiOutShortMsg",
+    "extra": 4885371
+  },
+  {
+    "index": 849,
+    "record_offset": 20376,
+    "patch_offset": 9872504,
+    "name": "timeBeginPeriod",
+    "extra": 4885371
+  },
+  {
+    "index": 850,
+    "record_offset": 20400,
+    "patch_offset": 9872512,
+    "name": "timeEndPeriod",
+    "extra": 4885371
+  },
+  {
+    "index": 851,
+    "record_offset": 20424,
+    "patch_offset": 9872520,
+    "name": "sndPlaySoundW",
+    "extra": 4885371
+  },
+  {
+    "index": 852,
+    "record_offset": 20448,
+    "patch_offset": 9872528,
+    "name": "timeGetTime",
+    "extra": 4885371
+  },
+  {
+    "index": 853,
+    "record_offset": 20472,
+    "patch_offset": 9872536,
+    "name": "midiOutUnprepareHeader",
+    "extra": 4885371
+  },
+  {
+    "index": 854,
+    "record_offset": 20496,
+    "patch_offset": 9871720,
+    "name": "DrawDibClose",
+    "extra": 4886233
+  },
+  {
+    "index": 855,
+    "record_offset": 20520,
+    "patch_offset": 9871728,
+    "name": "DrawDibOpen",
+    "extra": 4886233
+  },
+  {
+    "index": 856,
+    "record_offset": 20544,
+    "patch_offset": 9871736,
+    "name": "DrawDibDraw",
+    "extra": 4886233
+  },
+  {
+    "index": 857,
+    "record_offset": 20568,
+    "patch_offset": 9871744,
+    "name": "DrawDibRealize",
+    "extra": 4886233
+  },
+  {
+    "index": 858,
+    "record_offset": 20592,
+    "patch_offset": 9871752,
+    "name": "DrawDibEnd",
+    "extra": 4886233
+  },
+  {
+    "index": 859,
+    "record_offset": 20616,
+    "patch_offset": 9871760,
+    "name": "DrawDibSetPalette",
+    "extra": 4886233
+  },
+  {
+    "index": 860,
+    "record_offset": 20640,
+    "patch_offset": 9871696,
+    "name": "acmFormatDetailsW",
+    "extra": 4886331
+  },
+  {
+    "index": 861,
+    "record_offset": 20664,
+    "patch_offset": 9871704,
+    "name": "acmFormatTagDetailsW",
+    "extra": 4886331
+  },
+  {
+    "index": 862,
+    "record_offset": 20688,
+    "patch_offset": 9871776,
+    "name": "UuidCreate",
+    "extra": 4886375
+  }
+]

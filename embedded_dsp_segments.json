@@ -1,0 +1,33 @@
+{
+  "engine_blob_start": 4920240,
+  "engine_blob_end": 14778288,
+  "blob_len": 9858048,
+  "image_base": 6442450944,
+  "image_mapping_len": 12144640,
+  "segments": [
+    {
+      "dest": 4096,
+      "src": 0,
+      "file_len": 6575104,
+      "mem_len": 6575104,
+      "permissions": 5,
+      "pad": 0
+    },
+    {
+      "dest": 6586368,
+      "src": 6575104,
+      "file_len": 3166720,
+      "mem_len": 3166720,
+      "permissions": 1,
+      "pad": 0
+    },
+    {
+      "dest": 9756672,
+      "src": 9741824,
+      "file_len": 116224,
+      "mem_len": 852832,
+      "permissions": 3,
+      "pad": 0
+    }
+  ]
+}

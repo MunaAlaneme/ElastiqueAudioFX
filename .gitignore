@@ -30,3 +30,10 @@
 *.exe
 *.out
 *.app
+
+# Local release builds and packages
+/build-release/
+/dist/
+/sfzplane/port/build/
+/sfzplane/mac/build/
+.DS_Store

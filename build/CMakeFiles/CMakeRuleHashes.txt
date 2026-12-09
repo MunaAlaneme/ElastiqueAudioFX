@@ -1,3 +1,0 @@
-# Hashes of file build rules.
-cb4edebc3ce974417416c938eee468b1 ElastiquePlugin_artefacts/JuceLibraryCode/ElastiquePlugin_AU/PkgInfo
-13e4c97be9531d9c06e6b5294f2dbcc5 ElastiquePlugin_artefacts/JuceLibraryCode/ElastiquePlugin_VST3/PkgInfo

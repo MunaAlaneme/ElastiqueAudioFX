@@ -1,5 +1,10 @@
 #pragma once
+
+#include <array>
+#include <memory>
+
 #include <juce_audio_processors/juce_audio_processors.h>
+#include "StandalonePitchShiftBackend.h"
 
 class ElastiquePluginProcessor  : public juce::AudioProcessor
 {
@@ -32,5 +37,12 @@ public:
     static juce::AudioProcessorValueTreeState::ParameterLayout createParameterLayout();
 
 private:
+    static constexpr int kMaxVoices = 8;
+    std::unique_ptr<elastique::DspBackend> dsp;
+    juce::AudioBuffer<float> dryScratch;
+    juce::AudioBuffer<float> voiceScratch;
+    int preparedBlockSize = 0;
+    int preparedChannels = 0;
+
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (ElastiquePluginProcessor)
 };

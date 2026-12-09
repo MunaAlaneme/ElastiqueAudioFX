@@ -1,0 +1,43 @@
+
+ulong fcn.18029bdf0(void)
+
+{
+    global.0x18033d3a8 = 0x18029c4e0;
+    global.0x18033d3b0 = 0x18029c4b0;
+    global.0x18033d3b8 = 0x18029c910;
+    global.0x18033d3d8 = 0x18029c7b0;
+    global.0x18033d3d0 = 0x18029c750;
+    global.0x18033d3e0 = 0x18029c770;
+    global.0x18033d3c0 = 0x18029c800;
+    global.0x18033d3c8 = 0x18029c810;
+    global.0x18033d3e8 = 0x18029c8a0;
+    global.0x18033d3f0 = 0x18029c740;
+    global.0x18033d3f8 = 0x18029c730;
+    global.0x18033d400 = 0x18029c900;
+    global.0x18033d408 = 0x18029c8c0;
+    global.0x18033d410 = 0x18029c8b0;
+    global.0x18033d418 = 0x18029c7d0;
+    global.0x18033d420 = 0x18029c880;
+    global.0x18033d428 = 0x18029c720;
+    global.0x18033d430 = 0x18029c7f0;
+    global.0x18033d438 = 0x18029c8f0;
+    global.0x18033d440 = 0x18029c840;
+    global.0x18033d450 = 0x18029c830;
+    global.0x18033d458 = 0x18029c820;
+    global.0x18033d448 = 0x18029c7e0;
+    global.0x18033d460 = 0x18029c1f0;
+    global.0x18033d468 = 0x18029c380;
+    global.0x18033d470 = 0x18029c040;
+    global.0x18033d478 = 0x18029c310;
+    global.0x18033d480 = 0x18029c100;
+    global.0x18033d488 = 0x18029c330;
+    global.0x18033d490 = 0x18029c110;
+    global.0x18033d498 = 0x18029bff0;
+    global.0x18033d4a0 = 0x18029c050;
+    global.0x18033d4a8 = 0x18029c500;
+    global.0x18033d4b0 = 0x18029c8d0;
+    global.0x18033d4c8 = 0x18029e0f0;
+    global.0x18033d4d0 = 0x18029e1f0;
+    return 3;
+}
+

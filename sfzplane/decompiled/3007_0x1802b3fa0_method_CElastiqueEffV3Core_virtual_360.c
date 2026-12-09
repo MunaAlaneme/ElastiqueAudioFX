@@ -1,0 +1,10 @@
+
+int method.CElastiqueEffV3Core.virtual_360(int64_t arg1)
+
+{
+    int iVar1;
+    
+    iVar1 = fcn.1802bf090(arg1 + 0xb8);
+    return iVar1 * *(arg1 + 0x34);
+}
+

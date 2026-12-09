@@ -1,3 +1,0 @@
-/Users/mac/Downloads/elastique_reconstruction/build/_deps/juce-subbuild/CMakeFiles/juce-populate.dir
-/Users/mac/Downloads/elastique_reconstruction/build/_deps/juce-subbuild/CMakeFiles/edit_cache.dir
-/Users/mac/Downloads/elastique_reconstruction/build/_deps/juce-subbuild/CMakeFiles/rebuild_cache.dir
